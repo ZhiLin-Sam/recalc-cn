@@ -1,0 +1,60 @@
+name: Update Playwright snapshots (Linux)
+
+# The repository stores Linux-rendered aria snapshots (CI runs on ubuntu).
+# When the UI copy or layout changes, regenerate them on Linux here and commit
+# the result, so the regular CI Playwright job compares like against like.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-snapshots
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Install mise and tools
+        uses: jdx/mise-action@v5
+        with:
+          install: true
+          cache: true
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # Tests run against the runner image's preinstalled Google Chrome
+      # (channel: 'chrome'), so only install it if the image lacks it.
+      - name: Ensure Google Chrome is available
+        timeout-minutes: 5
+        run: |
+          if ! command -v google-chrome >/dev/null 2>&1; then
+            pnpm exec playwright install --with-deps chrome
+          fi
+
+      - name: Build application
+        run: pnpm run build
+
+      - name: Update aria snapshots
+        continue-on-error: true
+        run: pnpm exec playwright test --update-snapshots
+
+      - name: Commit updated snapshots
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet -- playwright-tests; then
+            echo "No snapshot changes to commit"
+            exit 0
+          fi
+          git add playwright-tests
+          git commit -m "chore(tests): 用 Linux 渲染结果更新 Playwright aria 快照"
+          git push

@@ -70,15 +70,18 @@ export async function waitForStock(page: Page): Promise<void> {
  * its width asynchronously via `ResizeObserver` after mount. The X axis has
  * no explicit `type="number"`/`ticks`, so Recharts treats it as a category
  * axis and renders a *width-dependent subset* of the raw data-sample
- * timestamps as ticks. If an aria snapshot is captured before the
- * `ResizeObserver` settles the width, a different tick subset can be
- * captured on different runs, producing a flaky snapshot diff even though
- * all underlying values are deterministic.
+ * timestamps as ticks. If an aria snapshot is captured before the width and
+ * the data settle, a different tick subset can be captured on different runs
+ * (or different platforms), producing a flaky snapshot diff even though all
+ * underlying values are deterministic.
  *
- * This waits until the chart's SVG surface has a measured (non-zero) width
- * and the number of rendered X-axis ticks is stable across two consecutive
- * animation frames.
+ * This waits until the chart's SVG surface has a measured (non-zero) width and
+ * the same X-axis tick labels have been rendered for a quiet window, so a
+ * stale calculation result or a late `ResizeObserver` pass cannot slip into
+ * the snapshot.
  */
+const CHART_QUIET_PERIOD_MS = 500;
+
 export async function waitForChartSettled(page: Page, mainTestId: string) {
   await page
     .locator(`[data-testid="${mainTestId}"] .recharts-surface`)
@@ -86,23 +89,35 @@ export async function waitForChartSettled(page: Page, mainTestId: string) {
     .waitFor({ state: 'attached', timeout: 30000 });
 
   await page.waitForFunction(
-    (id: string) => {
+    ({ mainTestId: id, quietPeriodMs }) => {
       const root = document.querySelector(`[data-testid="${id}"]`);
       const svg = root?.querySelector('.recharts-surface');
       if (!svg) return false;
       if (Number(svg.getAttribute('width') ?? '0') <= 0) return false;
 
-      const tickCount = root?.querySelectorAll(
+      const ticks = root?.querySelectorAll(
         '.recharts-xAxis .recharts-cartesian-axis-tick',
-      ).length;
-      if (tickCount === undefined || tickCount <= 0) return false;
+      );
+      if (ticks === undefined) return false;
 
-      const w = window as unknown as { __chartTickCount?: number };
-      const stable = w.__chartTickCount === tickCount;
-      w.__chartTickCount = tickCount;
-      return stable;
+      // The tick labels — not just their count — identify the rendered data
+      // subset, so a stale simulation result resets the quiet window.
+      const signature = Array.from(ticks)
+        .map((tick) => tick.textContent ?? '')
+        .join('|');
+      if (signature === '') return false;
+
+      const now = performance.now();
+      const state = window as unknown as {
+        __chartSignature?: { signature: string; since: number };
+      };
+      if (state.__chartSignature?.signature !== signature) {
+        state.__chartSignature = { signature, since: now };
+        return false;
+      }
+      return now - state.__chartSignature.since >= quietPeriodMs;
     },
-    mainTestId,
-    { timeout: 30000, polling: 'raf' },
+    { mainTestId, quietPeriodMs: CHART_QUIET_PERIOD_MS },
+    { timeout: 30000, polling: 100 },
   );
 }
