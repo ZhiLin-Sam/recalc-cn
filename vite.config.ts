@@ -6,7 +6,20 @@ import Icons from 'unplugin-icons/vite';
 import { comlink } from 'vite-plugin-comlink';
 import { defineConfig } from 'vitest/config';
 
+/**
+ * Deployment root. GitHub Pages serves project sites under `/<repo>/`, so the
+ * asset base is configurable; `SITE_URL` is injected into the app as
+ * `__SITE_URL__` so prerendered and client-side canonical/OG/JSON-LD URLs
+ * agree. Defaults keep the upstream Cloudflare deployment at the domain root.
+ */
+const BASE_PATH = process.env.BASE_PATH ?? '/';
+const SITE_URL = (process.env.SITE_URL ?? 'https://reca.lc').replace(/\/$/, '');
+
 export default defineConfig({
+  base: BASE_PATH,
+  define: {
+    __SITE_URL__: JSON.stringify(SITE_URL),
+  },
   plugins: [
     tailwindcss(),
     // The React Router plugin injects a dev-server HMR preamble that throws as

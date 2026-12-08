@@ -1,20 +1,51 @@
-import { readdirSync, writeFileSync } from 'node:fs';
+import {
+  copyFileSync,
+  existsSync,
+  readdirSync,
+  renameSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
 import { join } from 'node:path';
 
 import type { Config } from '@react-router/dev/config';
 
-import { pageUrl } from './app/lib/seo';
 import { routePaths, sitemapXml } from './app/lib/sitemap';
 
 // Dev-only routes that should never be prerendered or indexed.
 const EXCLUDED_PRERENDER_PATHS = ['/dev/error'];
 
+/**
+ * Deployment roots.
+ *
+ * GitHub Pages serves project sites under `/<repo>/`, so `BASE_PATH` drives
+ * both Vite's asset base (see vite.config.ts) and the router basename, while
+ * `SITE_URL` (which already includes the base path) feeds canonical, Open
+ * Graph, sitemap, and robots.txt URLs. Defaults keep the upstream Cloudflare
+ * deployment at the domain root.
+ */
+const DEFAULT_SITE_URL = 'https://reca.lc';
+const SITE_URL = (process.env.SITE_URL ?? DEFAULT_SITE_URL).replace(/\/$/, '');
+const BASE_PATH = process.env.BASE_PATH ?? '/';
+/**
+ * React Router requires `basename` to begin with the Vite `base` and to be a
+ * string, so a project deployment keeps the trailing slash (`/recalc-cn/`);
+ * the router normalizes it when building links.
+ */
+const BASENAME = BASE_PATH === '/' ? '/' : BASE_PATH;
+
+/** Resolve a route path (e.g. "/flywheel") to an absolute deployment URL. */
+function absoluteUrl(path: string): string {
+  return path === '/' ? SITE_URL : `${SITE_URL}${path}`;
+}
+
 export default {
   ssr: false,
+  basename: BASENAME,
   async prerender({ getStaticPaths }) {
     // Bake every real route to static HTML at build time so its meta tags,
     // canonical link, and JSON-LD are present in the initial response for
-    // crawlers and social scrapers (SPA mode alone only renders them after
+    // crawlers and social scrapers (SPA Mode alone only renders them after
     // client JS executes).
     return getStaticPaths().filter(
       (path) => !EXCLUDED_PRERENDER_PATHS.includes(path),
@@ -22,13 +53,58 @@ export default {
   },
   buildEnd({ reactRouterConfig }) {
     const clientDirectory = join(reactRouterConfig.buildDirectory, 'client');
+
+    // Hosts without SPA fallback (GitHub Pages) serve 404.html for unknown
+    // paths; booting the SPA there lets the router render its own 404 page.
+    const spaFallback = join(clientDirectory, '__spa-fallback.html');
+    const shellPath = existsSync(spaFallback)
+      ? spaFallback
+      : join(clientDirectory, 'index.html');
+    if (existsSync(shellPath)) {
+      copyFileSync(shellPath, join(clientDirectory, '404.html'));
+    }
+
+    // With a basename, React Router prerenders the pages under
+    // `build/client/<basename>/`; GitHub Pages already serves the artifact at
+    // `/<repo>/`, so flatten that directory back to the artifact root to avoid
+    // a duplicated prefix.
+    if (BASENAME !== '/') {
+      const prefixedDirectory = join(
+        clientDirectory,
+        BASENAME.replace(/^\/+|\/+$/g, ''),
+      );
+      if (existsSync(prefixedDirectory)) {
+        for (const entry of readdirSync(prefixedDirectory)) {
+          const target = join(clientDirectory, entry);
+          rmSync(target, { recursive: true, force: true });
+          renameSync(join(prefixedDirectory, entry), target);
+        }
+        rmSync(prefixedDirectory, { recursive: true, force: true });
+      }
+    }
+
     const files = readdirSync(clientDirectory, {
       recursive: true,
       encoding: 'utf8',
     });
+    const paths = routePaths(files);
+
     writeFileSync(
       join(clientDirectory, 'sitemap.xml'),
-      sitemapXml(routePaths(files).map(pageUrl)),
+      sitemapXml(paths.map(absoluteUrl)),
+    );
+
+    // `public/robots.txt` is the upstream default; rewrite the sitemap URL so
+    // the file always points at the deployment it was built for.
+    writeFileSync(
+      join(clientDirectory, 'robots.txt'),
+      [
+        'User-agent: *',
+        'Allow: /',
+        '',
+        `Sitemap: ${absoluteUrl('/sitemap.xml')}`,
+        '',
+      ].join('\n'),
     );
   },
 } satisfies Config;

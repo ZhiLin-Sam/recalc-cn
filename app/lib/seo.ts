@@ -7,8 +7,12 @@ import type { Locale } from '~/i18n/locale';
  * production origin and the shared meta-tag builder — every route's meta()
  * should go through buildMeta() rather than hand-rolling title/description/
  * canonical/OG/Twitter tags.
+ *
+ * The origin is injected at build time (see vite.config.ts) so the same source
+ * can be deployed at the upstream domain root or under a GitHub Pages
+ * project path.
  */
-export const BASE_URL = 'https://reca.lc';
+export const BASE_URL = __SITE_URL__;
 export const SITE_NAME = 'ReCalc';
 export const OG_IMAGE = `${BASE_URL}/og-image.png`;
 

@@ -26,5 +26,6 @@
     "skipLibCheck": true,
     "strict": true
   },
-  "exclude": [".jj", "wpilib", "build"]
+  "exclude": [".jj", "wpilib", "build", "tmp"]
 }
+

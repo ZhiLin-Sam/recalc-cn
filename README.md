@@ -44,3 +44,15 @@ pnpm run dev
 - Comlink（后台 worker 通信）
 - Vitest + Playwright（测试）
 - 图标：https://icon-sets.iconify.design/
+
+## 部署
+
+站点是 `ssr: false` + 全路由预渲染的静态站点，`pnpm run build` 产出 `build/client`，部署目标通过两个构建期环境变量控制：
+
+| 变量        | 默认值            | 作用                                                                                   |
+| ----------- | ----------------- | -------------------------------------------------------------------------------------- |
+| `BASE_PATH` | `/`               | 资源与路由前缀（GitHub Pages 项目站点为 `/<repo>/`）                                   |
+| `SITE_URL`  | `https://reca.lc` | canonical / Open Graph / JSON-LD / sitemap / robots.txt 的绝对地址，需包含 `BASE_PATH` |
+
+- **GitHub Pages**：`.github/workflows/deploy-pages.yml` 在 push 到 `main` 时构建并发布到 `https://zhilin-sam.github.io/recalc-cn/`（已注入 `BASE_PATH=/recalc-cn/` 与对应 `SITE_URL`）。
+- **Cloudflare Workers（上游方式）**：保持默认变量，`pnpm run deploy`（`cf deploy ./build/client`）。

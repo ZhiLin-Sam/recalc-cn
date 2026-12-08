@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { isRouteErrorResponse } from 'react-router';
+import { isRouteErrorResponse, Link } from 'react-router';
 
 import { Button } from '~/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '~/components/ui/card';
@@ -104,7 +104,7 @@ export function ErrorDisplay({ error }: Props) {
 
           <div className="flex gap-2">
             <Button asChild>
-              <a href="/">{t('Go home')}</a>
+              <Link to="/">{t('Go home')}</Link>
             </Button>
             <Button variant="outline" onClick={copyDetails}>
               {copied ? t('Copied!') : t('Copy error details')}
