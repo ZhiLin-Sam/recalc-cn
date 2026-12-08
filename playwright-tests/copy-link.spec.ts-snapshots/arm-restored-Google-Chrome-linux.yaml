@@ -1,90 +1,90 @@
-- heading "Arm Calculator" [level=1]
-- button "Copy Link":
+- heading "机械臂计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- heading "Motor & Gearing" [level=2]
-- text: Motor
-- spinbutton "Motor": "1"
+  - text: 复制链接
+- heading "电机与传动" [level=2]
+- text: 电机
+- spinbutton "电机": "1"
 - combobox: NEO
-- text: Ratio
-- spinbutton "Ratio": "200"
-- combobox: Reduction
-- heading "Arm Geometry" [level=2]
-- button "Arm Length"
-- spinbutton "Arm Length": "12"
+- text: 传动比
+- spinbutton "传动比": "200"
+- combobox: 减速比
+- heading "机械臂几何" [level=2]
+- button "臂长"
+- spinbutton "臂长": "12"
 - combobox: in
-- button "Load"
-- spinbutton "Load": "8"
+- button "负载"
+- spinbutton "负载": "8"
 - combobox: lbs
-- button "Min Angle"
-- spinbutton "Min Angle": "10"
+- button "最小角度"
+- spinbutton "最小角度": "10"
 - combobox: deg
-- button "Max Angle"
-- spinbutton "Max Angle": "80"
+- button "最大角度"
+- spinbutton "最大角度": "80"
 - combobox: deg
-- heading "Limits" [level=2]
-- button "Stator Limit"
-- spinbutton "Stator Limit": "50"
+- heading "限制" [level=2]
+- button "定子电流限制"
+- spinbutton "定子电流限制": "50"
 - combobox: A
-- button "Supply Limit"
-- spinbutton "Supply Limit": "70"
+- button "供电电流限制"
+- spinbutton "供电电流限制": "70"
 - combobox: A
-- button "Stator Voltage"
-- spinbutton "Stator Voltage": "11"
+- button "定子电压"
+- spinbutton "定子电压": "11"
 - combobox: V
-- button "Supply Voltage"
-- spinbutton "Supply Voltage": "12.6"
+- button "供电电压"
+- spinbutton "供电电压": "12.6"
 - combobox: V
-- button "Efficiency"
-- spinbutton "Efficiency": "90"
-- button "Battery Resistance"
-- spinbutton "Battery Resistance": "0.03"
+- button "效率"
+- spinbutton "效率": "90"
+- button "电池内阻"
+- spinbutton "电池内阻": "0.03"
 - combobox: Ohm
-- button "LQR Tuning":
+- button "LQR 调参":
   - img
-  - heading "LQR Tuning" [level=2]
-- text: Time to Goal (Up) 0.436
+  - heading "LQR 调参" [level=2]
+- text: 到达目标时间（向上） 0.436
 - combobox: s
-- text: Time to Goal (Down) 0.426
+- text: 到达目标时间（向下） 0.426
 - combobox: s
-- heading "Simulation (Going Up)" [level=2]
+- heading "仿真（向上运动）" [level=2]
 - list:
   - listitem:
-    - img "Battery Voltage (V) legend icon"
-    - text: Battery Voltage (V)
+    - img "供电电流（A） legend icon"
+    - text: 供电电流（A）
   - listitem:
-    - img "Motor RPM legend icon"
-    - text: Motor RPM
+    - img "定子电流（A） legend icon"
+    - text: 定子电流（A）
   - listitem:
-    - img "Stator Current (A) legend icon"
-    - text: Stator Current (A)
+    - img "电机转速（RPM） legend icon"
+    - text: 电机转速（RPM）
   - listitem:
-    - img "Supply Current (A) legend icon"
-    - text: Supply Current (A)
-- application: Time (s) Current (A) / Voltage (V) Motor Speed (RPM) 0.001 0.041 0.081 0.121 0.161 0.201 0.241 0.281 0.321 0.361 0.401 0.436 0 7 14 21 28 0 1500 3000 4500 6000
-- heading "Simulation (Going Down)" [level=2]
+    - img "电池电压（V） legend icon"
+    - text: 电池电压（V）
+- application: 时间（s） 电流（A）/ 电压（V） 电机转速（RPM） 0.001 0.041 0.081 0.121 0.161 0.201 0.241 0.281 0.321 0.361 0.401 0.436 0 7 14 21 28 0 1500 3000 4500 6000
+- heading "仿真（向下运动）" [level=2]
 - list:
   - listitem:
-    - img "Battery Voltage (V) legend icon"
-    - text: Battery Voltage (V)
+    - img "供电电流（A） legend icon"
+    - text: 供电电流（A）
   - listitem:
-    - img "Motor RPM legend icon"
-    - text: Motor RPM
+    - img "定子电流（A） legend icon"
+    - text: 定子电流（A）
   - listitem:
-    - img "Stator Current (A) legend icon"
-    - text: Stator Current (A)
+    - img "电机转速（RPM） legend icon"
+    - text: 电机转速（RPM）
   - listitem:
-    - img "Supply Current (A) legend icon"
-    - text: Supply Current (A)
-- application: Time (s) Current (A) / Voltage (V) Motor Speed (RPM) 0.031 0.071 0.111 0.151 0.191 0.231 0.271 0.311 0.351 0.391 0.426 -9 0 9 18 27 0 1500 3000 4500 6000
+    - img "电池电压（V） legend icon"
+    - text: 电池电压（V）
+- application: 时间（s） 电流（A）/ 电压（V） 电机转速（RPM） 0.031 0.071 0.111 0.151 0.191 0.231 0.271 0.311 0.351 0.391 0.426 -9 0 9 18 27 0 1500 3000 4500 6000
 - text: kV 3.849
 - combobox: V*s/rad
 - text: kA 0.005
 - combobox: V*s^2/rad
 - text: kG 0.172
 - combobox: V
-- text: Feedback kP 76.303
+- text: 反馈 kP 76.303
 - combobox: V/rad
-- text: Feedback kD 0.273
+- text: 反馈 kD 0.273
 - combobox: V*s/rad

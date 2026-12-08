@@ -1,37 +1,37 @@
-- heading "Gears Calculator" [level=1]
-- button "Copy Link":
+- heading "齿轮计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- text: Gear 1 Teeth
-- spinbutton "Gear 1 Teeth": "40"
-- text: Gear 2 Teeth
-- spinbutton "Gear 2 Teeth": "36"
-- text: Gear DP
-- spinbutton "Gear DP": "20"
-- text: Center Distance 1.900
+  - text: 复制链接
+- paragraph: 参数
+- text: 齿轮 1 齿数
+- spinbutton "齿轮 1 齿数": "40"
+- text: 齿轮 2 齿数
+- spinbutton "齿轮 2 齿数": "36"
+- text: 齿轮 DP
+- spinbutton "齿轮 DP": "20"
+- text: 中心距 1.900
 - combobox: in
 - img
 - paragraph:
-  - text: Many smaller gears have a different pitch diameter than their tooth count. This calculator does not account for this. For example,
+  - text: 许多小齿轮的节圆直径与其齿数并不对应。 本计算器未考虑这一点。 例如，
   - link "WCP-1720":
     - /url: https://wcproducts.com/products/wcp-1720
-  - text: has 16t but an 18t center distance — use 18t in this calculator.
+  - text: 有 16t，但中心距相当于 18t——请在本计算器中按 18t 输入。
 - table:
   - rowgroup:
-    - row "Matching COTS Gears31 In stock only":
-      - columnheader "Matching COTS Gears31 In stock only":
-        - text: Matching COTS Gears31
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品齿轮31 仅显示有货":
+      - columnheader "匹配的成品齿轮31 仅显示有货":
+        - text: 匹配的成品齿轮31
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "AndyMark am-3816 36 1/2\" Hex In stock":
+    - row "AndyMark am-3816 36 1/2\" Hex 有货":
       - cell "AndyMark am-3816":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354139820
@@ -40,8 +40,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354139820
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-4709 36 1/2\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-4709 36 1/2\" Hex 有货":
       - cell "AndyMark am-4709":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354172588
@@ -50,8 +50,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354172588
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "REV REV-21-1929 36 1/2\" Hex In stock":
+      - cell "有货"
+    - row "REV REV-21-1929 36 1/2\" Hex 有货":
       - cell "REV REV-21-1929":
         - link "REV":
           - /url: https://www.revrobotics.com/20DP-Gears-0.5-Hex/
@@ -60,8 +60,8 @@
           - /url: https://www.revrobotics.com/20DP-Gears-0.5-Hex/
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0175 36 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0175 36 1/2\" Hex 有货":
       - cell "WCP WCP-0175":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0175?variant=35666729599136
@@ -70,8 +70,8 @@
           - /url: https://wcproducts.com/products/wcp-0175?variant=35666729599136
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0555 36 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0555 36 1/2\" Hex 有货":
       - cell "WCP WCP-0555":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0555?variant=43542766485716
@@ -80,8 +80,8 @@
           - /url: https://wcproducts.com/products/wcp-0555?variant=43542766485716
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0709 36 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0709 36 1/2\" Hex 有货":
       - cell "WCP WCP-0709":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0709?variant=35666631622816
@@ -90,8 +90,8 @@
           - /url: https://wcproducts.com/products/wcp-0709?variant=35666631622816
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-5138 36 3/8\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-5138 36 3/8\" Hex 有货":
       - cell "AndyMark am-5138":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493358006444
@@ -100,8 +100,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493358006444
       - cell "36"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0549 36 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0549 36 3/8\" Hex 有货":
       - cell "WCP WCP-0549":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0549?variant=43542744334548
@@ -110,8 +110,8 @@
           - /url: https://wcproducts.com/products/wcp-0549?variant=43542744334548
       - cell "36"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0691 36 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0691 36 3/8\" Hex 有货":
       - cell "WCP WCP-0691":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0691?variant=35666630574240
@@ -120,8 +120,8 @@
           - /url: https://wcproducts.com/products/wcp-0691?variant=35666630574240
       - cell "36"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-1938 36 HXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1938 36 HXL 有货":
       - cell "WCP WCP-1938":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1938?variant=48304100049108
@@ -130,8 +130,8 @@
           - /url: https://wcproducts.com/products/wcp-1938?variant=48304100049108
       - cell "36"
       - cell "HXL"
-      - cell "In stock"
-    - row "WCP WCP-1965 36 HXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1965 36 HXL 有货":
       - cell "WCP WCP-1965":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1965?variant=47959357620436
@@ -140,8 +140,8 @@
           - /url: https://wcproducts.com/products/wcp-1965?variant=47959357620436
       - cell "36"
       - cell "HXL"
-      - cell "In stock"
-    - row "REV REV-21-3012 36 MAXSpline In stock":
+      - cell "有货"
+    - row "REV REV-21-3012 36 MAXSpline 有货":
       - cell "REV REV-21-3012":
         - link "REV":
           - /url: https://www.revrobotics.com/20DP-Gears-Maxspline/
@@ -150,8 +150,8 @@
           - /url: https://www.revrobotics.com/20DP-Gears-Maxspline/
       - cell "36"
       - cell "MAXSpline"
-      - cell "In stock"
-    - row "WCP WCP-1083 36 SplineXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1083 36 SplineXL 有货":
       - cell "WCP WCP-1083":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1083?variant=44259191652564
@@ -160,10 +160,10 @@
           - /url: https://wcproducts.com/products/wcp-1083?variant=44259191652564
       - cell "36"
       - cell "SplineXL"
-      - cell "In stock"
+      - cell "有货"
     - row "40T":
       - cell "40T"
-    - row "WCP WCP-0093 40 1.125\" Round In stock":
+    - row "WCP WCP-0093 40 1.125\" Round 有货":
       - cell "WCP WCP-0093":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0093?variant=35666722128032
@@ -172,8 +172,8 @@
           - /url: https://wcproducts.com/products/wcp-0093?variant=35666722128032
       - cell "40"
       - cell "1.125\" Round"
-      - cell "In stock"
-    - row "AndyMark am-3487 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-3487 40 1/2\" Hex 有货":
       - cell "AndyMark am-3487":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354238124
@@ -182,8 +182,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354238124
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-4710 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-4710 40 1/2\" Hex 有货":
       - cell "AndyMark am-4710":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354270892
@@ -192,8 +192,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354270892
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-5148 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-5148 40 1/2\" Hex 有货":
       - cell "AndyMark am-5148":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354893484
@@ -202,8 +202,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493354893484
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "REV REV-21-1931 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "REV REV-21-1931 40 1/2\" Hex 有货":
       - cell "REV REV-21-1931":
         - link "REV":
           - /url: https://www.revrobotics.com/20DP-Gears-0.5-Hex/
@@ -212,8 +212,8 @@
           - /url: https://www.revrobotics.com/20DP-Gears-0.5-Hex/
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0116 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0116 40 1/2\" Hex 有货":
       - cell "WCP WCP-0116":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0116?variant=35666724028576
@@ -222,8 +222,8 @@
           - /url: https://wcproducts.com/products/wcp-0116?variant=35666724028576
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0177 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0177 40 1/2\" Hex 有货":
       - cell "WCP WCP-0177":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0177?variant=35666730811552
@@ -232,8 +232,8 @@
           - /url: https://wcproducts.com/products/wcp-0177?variant=35666730811552
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0711 40 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0711 40 1/2\" Hex 有货":
       - cell "WCP WCP-0711":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0711?variant=35666591252640
@@ -242,8 +242,8 @@
           - /url: https://wcproducts.com/products/wcp-0711?variant=35666591252640
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-3013b 40 1/4\" Round In stock":
+      - cell "有货"
+    - row "AndyMark am-3013b 40 1/4\" Round 有货":
       - cell "AndyMark am-3013b":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/40-tooth-20-dp-0-5-in-round-bore-aluminum-bolt-circle-bearing-gear-for-swerve-and-steer?variant=44495444279468
@@ -252,8 +252,8 @@
           - /url: https://www.andymark.com/products/40-tooth-20-dp-0-5-in-round-bore-aluminum-bolt-circle-bearing-gear-for-swerve-and-steer?variant=44495444279468
       - cell "40"
       - cell "1/4\" Round"
-      - cell "In stock"
-    - row "AndyMark am-0024 40 3/8\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-0024 40 3/8\" Hex 有货":
       - cell "AndyMark am-0024":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/40-tooth-20-dp-0-375-in-hex-bore-steel-gear?variant=44497405411500
@@ -262,8 +262,8 @@
           - /url: https://www.andymark.com/products/40-tooth-20-dp-0-375-in-hex-bore-steel-gear?variant=44497405411500
       - cell "40"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-3976 40 3/8\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-3976 40 3/8\" Hex 有货":
       - cell "AndyMark am-3976":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493357842604
@@ -272,8 +272,8 @@
           - /url: https://www.andymark.com/products/standard-20-dp-gears?variant=44493357842604
       - cell "40"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0551 40 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0551 40 3/8\" Hex 有货":
       - cell "WCP WCP-0551":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0551?variant=43542750134484
@@ -282,8 +282,8 @@
           - /url: https://wcproducts.com/products/wcp-0551?variant=43542750134484
       - cell "40"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0693 40 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0693 40 3/8\" Hex 有货":
       - cell "WCP WCP-0693":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0693?variant=35666591056032
@@ -292,8 +292,8 @@
           - /url: https://wcproducts.com/products/wcp-0693?variant=35666591056032
       - cell "40"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-1940 40 HXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1940 40 HXL 有货":
       - cell "WCP WCP-1940":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1940?variant=48304101490900
@@ -302,8 +302,8 @@
           - /url: https://wcproducts.com/products/wcp-1940?variant=48304101490900
       - cell "40"
       - cell "HXL"
-      - cell "In stock"
-    - row "WCP WCP-1967 40 HXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1967 40 HXL 有货":
       - cell "WCP WCP-1967":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1967?variant=47959358046420
@@ -312,8 +312,8 @@
           - /url: https://wcproducts.com/products/wcp-1967?variant=47959358046420
       - cell "40"
       - cell "HXL"
-      - cell "In stock"
-    - row "REV REV-21-3014 40 MAXSpline In stock":
+      - cell "有货"
+    - row "REV REV-21-3014 40 MAXSpline 有货":
       - cell "REV REV-21-3014":
         - link "REV":
           - /url: https://www.revrobotics.com/20DP-Gears-Maxspline/
@@ -322,8 +322,8 @@
           - /url: https://www.revrobotics.com/20DP-Gears-Maxspline/
       - cell "40"
       - cell "MAXSpline"
-      - cell "In stock"
-    - row "WCP WCP-1085 40 SplineXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1085 40 SplineXL 有货":
       - cell "WCP WCP-1085":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1085?variant=44259214786772
@@ -332,8 +332,8 @@
           - /url: https://wcproducts.com/products/wcp-1085?variant=44259214786772
       - cell "40"
       - cell "SplineXL"
-      - cell "In stock"
-    - row "WCP WCP-1194 40 SplineXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1194 40 SplineXL 有货":
       - cell "WCP WCP-1194":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1194?variant=44063008030932
@@ -342,7 +342,7 @@
           - /url: https://wcproducts.com/products/wcp-1194?variant=44063008030932
       - cell "40"
       - cell "SplineXL"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

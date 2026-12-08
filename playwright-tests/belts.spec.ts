@@ -338,7 +338,7 @@ test.describe('Belt Calculator Onshape import/export', () => {
 
   test('links to the FRCDesign belt guide', async ({ page }) => {
     await expect(
-      page.getByRole('link', { name: 'FRCDesign belt guide' }),
+      page.getByRole('link', { name: 'FRCDesign 同步带指南' }),
     ).toHaveAttribute(
       'href',
       'https://frcdesign.org/learning-course/stage1/1b/belts/',
@@ -350,7 +350,7 @@ test.describe('Belt Calculator Onshape import/export', () => {
     await expect(
       page
         .getByRole('dialog')
-        .getByRole('link', { name: 'FRCDesign belt guide' }),
+        .getByRole('link', { name: 'FRCDesign 同步带指南' }),
     ).toHaveAttribute(
       'href',
       'https://frcdesign.org/learning-course/stage1/1b/belts/',
@@ -382,7 +382,7 @@ test.describe('Belt Calculator overlapping smaller belt', () => {
 
   test('suggests the larger belt', async ({ page }) => {
     await expect(
-      page.locator('[data-slot="card-title"]', { hasText: 'Larger Belt' }),
-    ).toContainText('Suggested');
+      page.locator('[data-slot="card-title"]', { hasText: '较大同步带' }),
+    ).toContainText('推荐');
   });
 });

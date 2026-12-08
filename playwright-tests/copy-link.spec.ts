@@ -1,4 +1,9 @@
-import { expect, test, waitForStock } from 'playwright-tests/helpers';
+import {
+  expect,
+  test,
+  waitForChartSettled,
+  waitForStock,
+} from 'playwright-tests/helpers';
 
 test.describe('Copy Link', () => {
   test('gears: copied URL restores state', async ({ page }) => {
@@ -8,7 +13,7 @@ test.describe('Copy Link', () => {
     await page.getByTestId('gear1Teeth').fill('40');
     await page.getByTestId('gear2Teeth').fill('60');
     await page.getByTestId('gearDP').fill('32');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/gears');
@@ -35,7 +40,7 @@ test.describe('Copy Link', () => {
     // Toggle useCustomBelt to true so customBeltTeeth is visible and testable
     await page.getByTestId('enableCustomBelt').click();
     await page.getByTestId('specificBeltTeeth').fill('100');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/belts');
@@ -58,8 +63,8 @@ test.describe('Copy Link', () => {
     await page.getByTestId('p2Teeth').fill('40');
     await page.getByTestId('desiredCenter').fill('8');
     await page.getByTestId('extraCenter').fill('1');
-    await page.getByLabel('Allow Half Links').click();
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByLabel('允许半节链').click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/chains');
@@ -90,7 +95,7 @@ test.describe('Copy Link', () => {
     await page.getByTestId('statorVoltage').fill('11');
     await page.getByTestId('batteryResistance').fill('0.03');
     await page.getByTestId('efficiency').fill('90');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/arm');
@@ -103,6 +108,7 @@ test.describe('Copy Link', () => {
       'false',
       { timeout: 30000 },
     );
+    await waitForChartSettled(page, 'arm-main');
 
     expect(await page.getByTestId('arm-main').ariaSnapshot()).toMatchSnapshot({
       name: 'arm-restored.yaml',
@@ -134,7 +140,7 @@ test.describe('Copy Link', () => {
     // Toggle useCustomFlywheelMoi so customFlywheelMoi is visible and testable
     await page.getByTestId('useCustomFlywheelMoi').click();
     await page.getByTestId('customFlywheelMoi').fill('2');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/flywheel');
@@ -147,6 +153,7 @@ test.describe('Copy Link', () => {
       'false',
       { timeout: 30000 },
     );
+    await waitForChartSettled(page, 'flywheel-main');
 
     expect(
       await page.getByTestId('flywheel-main').ariaSnapshot(),
@@ -164,7 +171,7 @@ test.describe('Copy Link', () => {
     await page.getByTestId('travelDistance').fill('10');
     await page.getByTestId('statorCurrentLimit').fill('40');
     await page.getByTestId('drivetrainSpeed').fill('12');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/intake');
@@ -195,7 +202,7 @@ test.describe('Copy Link', () => {
     await page.getByTestId('angle').fill('45');
     await page.getByTestId('batteryResistance').fill('0.03');
     await page.getByTestId('cascade').click();
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/linear');
@@ -208,6 +215,7 @@ test.describe('Copy Link', () => {
       'false',
       { timeout: 30000 },
     );
+    await waitForChartSettled(page, 'linear-main');
 
     expect(
       await page.getByTestId('linear-main').ariaSnapshot(),
@@ -222,7 +230,7 @@ test.describe('Copy Link', () => {
     await page.getByTestId('driven0').fill('50');
     await page.getByTestId('driving1').fill('15');
     await page.getByTestId('driven1').fill('45');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/ratio');
@@ -248,7 +256,7 @@ test.describe('Copy Link', () => {
       'false',
       { timeout: 30000 },
     );
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/ratio-finder');
@@ -284,13 +292,13 @@ test.describe('Copy Link', () => {
     await page.waitForLoadState('networkidle');
 
     await page.getByTestId('gear1Teeth').fill('40');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const firstUrl = await page.evaluate(() => navigator.clipboard.readText());
 
     await page.goto(firstUrl);
     await page.waitForLoadState('networkidle');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const secondUrl = await page.evaluate(() => navigator.clipboard.readText());
 
@@ -309,7 +317,7 @@ test.describe('Copy Link', () => {
       await page.goto(path);
       await page.waitForLoadState('networkidle');
 
-      await page.getByRole('button', { name: 'Copy Link' }).click();
+      await page.getByRole('button', { name: '复制链接' }).click();
 
       const url = await page.evaluate(() => navigator.clipboard.readText());
       const queryString = url.slice(url.indexOf('?') + 1);

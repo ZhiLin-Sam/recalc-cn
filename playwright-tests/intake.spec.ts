@@ -46,7 +46,7 @@ test.describe('Intake Calculator', () => {
 
   test('should match snapshot with ratio unit changed', async ({ page }) => {
     await page.getByTestId('selectratio').click();
-    await page.getByRole('option', { name: 'Step-up' }).click();
+    await page.getByRole('option', { name: '增速比' }).click();
     await page.waitForTimeout(100);
     await waitForStock(page);
     expect(await page.getByTestId('entrypoint').ariaSnapshot()).toMatchSnapshot(
@@ -242,7 +242,7 @@ test.describe('Intake Calculator', () => {
   test('should show an empty state when no wheel matches', async ({ page }) => {
     await page.getByTestId('rollerDiameter').fill('7.3');
     await page.waitForTimeout(100);
-    await expect(page.getByText('No matching wheels found')).toBeVisible();
+    await expect(page.getByText('未找到匹配的车轮')).toBeVisible();
   });
 
   test('should set drivetrain speed from a swerve module drive ratio', async ({
@@ -269,7 +269,7 @@ test.describe('Intake Calculator', () => {
   test('should apply a recommended ratio and motor via its Set button', async ({
     page,
   }) => {
-    const setButton = page.getByRole('button', { name: 'Set', exact: true });
+    const setButton = page.getByRole('button', { name: '应用', exact: true });
     await setButton.first().click();
     await page.waitForTimeout(100);
 

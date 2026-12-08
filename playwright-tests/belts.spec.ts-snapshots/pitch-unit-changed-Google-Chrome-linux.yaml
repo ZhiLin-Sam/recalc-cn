@@ -1,80 +1,80 @@
-- heading "Belt Calculator" [level=1]
-- button "Copy Link":
+- heading "同步带计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- button "Import from Onshape"
-- switch "Use Custom Belt"
-- text: Use Custom Belt
+  - text: 复制链接
+- paragraph: 参数
+- button "从 Onshape 导入"
+- switch "使用自定义同步带"
+- text: 使用自定义同步带
 - group:
   - button "GT2 (3mm)"
   - button "HTD (5mm)"
   - button "RT25 (0.25in)"
-- text: Pitch
-- spinbutton "Pitch": "5"
+- text: 节距
+- spinbutton "节距": "5"
 - combobox: in
-- text: Tooth Increment
-- spinbutton "Tooth Increment": "5"
-- text: Target Center
-- spinbutton "Target Center": "5"
+- text: 齿数步进
+- spinbutton "齿数步进": "5"
+- text: 目标中心距
+- spinbutton "目标中心距": "5"
 - combobox: in
-- text: Extra Center
-- spinbutton "Extra Center": "0"
+- text: 额外中心距
+- spinbutton "额外中心距": "0"
 - combobox: mm
-- text: Pulley 1 Teeth
-- spinbutton "Teeth": "16"
-- text: Pitch Diameter 25.465
+- text: 带轮 1 齿数
+- spinbutton "齿数": "16"
+- text: 节圆直径 25.465
 - combobox: in
-- text: Pulley 2 Teeth
-- spinbutton "Teeth": "24"
-- text: Pitch Diameter 38.197
+- text: 带轮 2 齿数
+- spinbutton "齿数": "24"
+- text: 节圆直径 38.197
 - combobox: in
-- text: Smaller Belt Belt Teeth 0 Center Distance 0.000
+- text: 较小同步带 同步带齿数 0 中心距 0.000
 - combobox: in
-- text: P1 Teeth in Mesh 0 P2 Teeth in Mesh 0 Pulley Clearance 0.000
+- text: P1 啮合齿数 0 P2 啮合齿数 0 带轮间隙 0.000
 - combobox: in
-- text: Error 0.000
+- text: 误差 0.000
 - combobox: in
-- text: Larger Belt
+- text: 较大同步带
 - img
-- text: Suggested Belt Teeth 0 Center Distance 0.000
+- text: 推荐 同步带齿数 0 中心距 0.000
 - combobox: in
-- text: P1 Teeth in Mesh 0 P2 Teeth in Mesh 0 Pulley Clearance 0.000
+- text: P1 啮合齿数 0 P2 啮合齿数 0 带轮间隙 0.000
 - combobox: in
-- text: Error 0.000
+- text: 误差 0.000
 - combobox: in
 - table:
   - rowgroup:
-    - row "Matching COTS Pulleys0 In stock only":
-      - columnheader "Matching COTS Pulleys0 In stock only":
-        - text: Matching COTS Pulleys0
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Width Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Width"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品带轮0 仅显示有货":
+      - columnheader "匹配的成品带轮0 仅显示有货":
+        - text: 匹配的成品带轮0
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 宽度 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "宽度"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "No matching pulleys found":
-      - cell "No matching pulleys found"
+    - row "未找到匹配的带轮":
+      - cell "未找到匹配的带轮"
 - table:
   - rowgroup:
-    - row "Matching COTS Belts0 In stock only":
-      - columnheader "Matching COTS Belts0 In stock only":
-        - text: Matching COTS Belts0
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Width Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Width"
-      - columnheader "Stock"
+    - row "匹配的成品同步带0 仅显示有货":
+      - columnheader "匹配的成品同步带0 仅显示有货":
+        - text: 匹配的成品同步带0
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 宽度 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "宽度"
+      - columnheader "库存"
   - rowgroup:
-    - row "No matching belts found":
-      - cell "No matching belts found"
+    - row "未找到匹配的同步带":
+      - cell "未找到匹配的同步带"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

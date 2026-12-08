@@ -1,37 +1,37 @@
-- heading "Gears Calculator" [level=1]
-- button "Copy Link":
+- heading "齿轮计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- text: Gear 1 Teeth
-- spinbutton "Gear 1 Teeth": "40"
-- text: Gear 2 Teeth
-- spinbutton "Gear 2 Teeth": "60"
-- text: Gear DP
-- spinbutton "Gear DP": "32"
-- text: Center Distance 1.563
+  - text: 复制链接
+- paragraph: 参数
+- text: 齿轮 1 齿数
+- spinbutton "齿轮 1 齿数": "40"
+- text: 齿轮 2 齿数
+- spinbutton "齿轮 2 齿数": "60"
+- text: 齿轮 DP
+- spinbutton "齿轮 DP": "32"
+- text: 中心距 1.563
 - combobox: in
 - img
 - paragraph:
-  - text: Many smaller gears have a different pitch diameter than their tooth count. This calculator does not account for this. For example,
+  - text: 许多小齿轮的节圆直径与其齿数并不对应。 本计算器未考虑这一点。 例如，
   - link "WCP-1720":
     - /url: https://wcproducts.com/products/wcp-1720
-  - text: has 16t but an 18t center distance — use 18t in this calculator.
+  - text: 有 16t，但中心距相当于 18t——请在本计算器中按 18t 输入。
 - table:
   - rowgroup:
-    - row "Matching COTS Gears7 In stock only":
-      - columnheader "Matching COTS Gears7 In stock only":
-        - text: Matching COTS Gears7
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品齿轮7 仅显示有货":
+      - columnheader "匹配的成品齿轮7 仅显示有货":
+        - text: 匹配的成品齿轮7
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "AndyMark am-4332 40 1/2\" Hex In stock":
+    - row "AndyMark am-4332 40 1/2\" Hex 有货":
       - cell "AndyMark am-4332":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-32-dp-gears?variant=44495411642540
@@ -40,8 +40,8 @@
           - /url: https://www.andymark.com/products/standard-32-dp-gears?variant=44495411642540
       - cell "40"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-4328 40 3/8\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-4328 40 3/8\" Hex 有货":
       - cell "AndyMark am-4328":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-32-dp-gears?variant=44495411609772
@@ -50,8 +50,8 @@
           - /url: https://www.andymark.com/products/standard-32-dp-gears?variant=44495411609772
       - cell "40"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0746 40 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0746 40 3/8\" Hex 有货":
       - cell "WCP WCP-0746":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0746?variant=35666703450272
@@ -60,10 +60,10 @@
           - /url: https://wcproducts.com/products/wcp-0746?variant=35666703450272
       - cell "40"
       - cell "3/8\" Hex"
-      - cell "In stock"
+      - cell "有货"
     - row "60T":
       - cell "60T"
-    - row "AndyMark am-4334 60 1/2\" Hex In stock":
+    - row "AndyMark am-4334 60 1/2\" Hex 有货":
       - cell "AndyMark am-4334":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/standard-32-dp-gears?variant=44495411740844
@@ -72,8 +72,8 @@
           - /url: https://www.andymark.com/products/standard-32-dp-gears?variant=44495411740844
       - cell "60"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-3483 60 1/4\" Round In stock":
+      - cell "有货"
+    - row "AndyMark am-3483 60 1/4\" Round 有货":
       - cell "AndyMark am-3483":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/60-tooth-32-dp-0-250-in-round-bore-steel-gear-for-evo-encoder?variant=44495376351404
@@ -82,8 +82,8 @@
           - /url: https://www.andymark.com/products/60-tooth-32-dp-0-250-in-round-bore-steel-gear-for-evo-encoder?variant=44495376351404
       - cell "60"
       - cell "1/4\" Round"
-      - cell "In stock"
-    - row "AndyMark am-0927 60 3/8\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-0927 60 3/8\" Hex 有货":
       - cell "AndyMark am-0927":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/60-tooth-32-dp-0-375-in-hex-bore-steel-gear?variant=44497382998188
@@ -92,8 +92,8 @@
           - /url: https://www.andymark.com/products/60-tooth-32-dp-0-375-in-hex-bore-steel-gear?variant=44497382998188
       - cell "60"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0747 60 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0747 60 3/8\" Hex 有货":
       - cell "WCP WCP-0747":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0747?variant=35666703483040
@@ -102,7 +102,7 @@
           - /url: https://wcproducts.com/products/wcp-0747?variant=35666703483040
       - cell "60"
       - cell "3/8\" Hex"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

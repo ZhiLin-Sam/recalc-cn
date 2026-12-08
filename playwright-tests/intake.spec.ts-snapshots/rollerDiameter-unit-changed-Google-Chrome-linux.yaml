@@ -1,88 +1,88 @@
-- heading "Intake Calculator" [level=1]
-- button "Copy Link":
+- heading "进料机构计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- heading "Motor & Gearing" [level=2]
-- text: Motor
-- spinbutton "Motor": "1"
+  - text: 复制链接
+- heading "电机与传动" [level=2]
+- text: 电机
+- spinbutton "电机": "1"
 - combobox: Kraken X60 (FOC)
-- text: Ratio
-- spinbutton "Ratio": "1.5"
-- combobox: Reduction
-- heading "Roller" [level=2]
-- button "Roller Diameter"
-- spinbutton "Roller Diameter": "2"
+- text: 传动比
+- spinbutton "传动比": "1.5"
+- combobox: 减速比
+- heading "进料辊" [level=2]
+- button "进料辊直径"
+- spinbutton "进料辊直径": "2"
 - combobox: cm
-- button "Travel Distance"
-- spinbutton "Travel Distance": "15"
+- button "行程"
+- spinbutton "行程": "15"
 - combobox: in
-- button "Stator Current Limit"
-- spinbutton "Stator Current Limit": "30"
+- button "定子电流限制"
+- spinbutton "定子电流限制": "30"
 - combobox: A
-- heading "Reverse Calculation" [level=2]
-- text: Quick set from a swerve module Drive Motor
+- heading "反向计算" [level=2]
+- text: 从转向驱动模块快速设定 驱动电机
 - combobox: Kraken X60
-- text: Module
+- text: 模块
 - combobox: MK5n
 - button "R1 15.1 ft/s"
 - button "R2 17.6 ft/s"
 - button "R3 20.1 ft/s"
-- button "Drivetrain Speed"
-- spinbutton "Drivetrain Speed": "17.6"
+- button "底盘速度"
+- spinbutton "底盘速度": "17.6"
 - combobox: ft/s
-- heading "Recommended Ratios per Motor" [level=2]
-- paragraph: The recommended ratio is the ratio at which the rollers will spin at twice the drivetrain speed.
-- text: Motor Ratio Stall Torque Thrifty Pulsar 0.73 0.33 N*m
-- button "Set"
+- heading "各电机推荐传动比" [level=2]
+- paragraph: 推荐传动比是让进料辊以两倍底盘速度旋转的传动比。
+- text: 电机 传动比 堵转扭矩 Thrifty Pulsar 0.73 0.33 N*m
+- button "应用"
 - text: Falcon 500 (FOC) 0.59 0.33 N*m
-- button "Set"
+- button "应用"
 - text: Falcon 500 0.62 0.33 N*m
-- button "Set"
+- button "应用"
 - text: NEO 550 1.14 0.32 N*m
-- button "Set"
+- button "应用"
 - text: Minion (Adv Hall) 0.75 0.32 N*m
-- button "Set"
+- button "应用"
 - text: NEO 2.0 0.58 0.32 N*m
-- button "Set"
+- button "应用"
 - text: NEO 0.58 0.32 N*m
-- button "Set"
+- button "应用"
 - text: Minion 0.75 0.32 N*m
-- button "Set"
+- button "应用"
 - text: BaneBots 550 1.88 0.31 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X60 0.59 0.31 N*m
-- button "Set"
+- button "应用"
 - text: BAG 1.29 0.30 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X44 0.76 0.30 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X60 (FOC) 0.56 0.30 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X44 (FOC) 0.72 0.30 N*m
-- button "Set"
+- button "应用"
 - text: 775pro 1.83 0.29 N*m
-- button "Set"
+- button "应用"
 - text: 775 RedLine 1.90 0.28 N*m
-- button "Set"
+- button "应用"
 - text: CIM 0.52 0.27 N*m
-- button "Set"
+- button "应用"
 - text: NEO Vortex 0.67 0.25 N*m
-- button "Set"
+- button "应用"
 - text: MiniCIM 0.57 0.25 N*m
-- button "Set"
+- button "应用"
 - text: AM-9015 1.39 0.20 N*m
-- button "Set"
+- button "应用"
 - text: Snowblower 0.01 0.08 N*m
-- button "Set"
-- button "Linear Speed"
-- spinbutton "Linear Speed" [disabled]: "13.2"
+- button "应用"
+- button "线速度"
+- spinbutton "线速度" [disabled]: "13.2"
 - combobox: ft/s
-- button "Time to Goal"
-- spinbutton "Time to Goal" [disabled]: "0.09"
+- button "到达目标时间"
+- spinbutton "到达目标时间" [disabled]: "0.09"
 - combobox: s
-- text: Bore
-- group "Filter wheels by bore":
+- text: 轴孔
+- group "按轴孔筛选车轮":
   - button "1.125\" Round"
   - button "1.25\" Round"
   - button "1/2\" Hex"
@@ -96,21 +96,21 @@
   - button "8mm"
 - table:
   - rowgroup:
-    - row "Matching COTS Wheels0 In stock only":
-      - columnheader "Matching COTS Wheels0 In stock only":
-        - text: Matching COTS Wheels0
-        - switch "In stock only"
-        - text: In stock only
-    - row "Wheel Diameter Bore Type Durometer Stock":
-      - columnheader "Wheel"
-      - columnheader "Diameter"
-      - columnheader "Bore"
-      - columnheader "Type"
-      - columnheader "Durometer"
-      - columnheader "Stock"
+    - row "匹配的成品车轮0 仅显示有货":
+      - columnheader "匹配的成品车轮0 仅显示有货":
+        - text: 匹配的成品车轮0
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "车轮 直径 轴孔 类型 邵氏硬度 库存":
+      - columnheader "车轮"
+      - columnheader "直径"
+      - columnheader "轴孔"
+      - columnheader "类型"
+      - columnheader "邵氏硬度"
+      - columnheader "库存"
   - rowgroup:
-    - row "No matching wheels found":
-      - cell "No matching wheels found"
+    - row "未找到匹配的车轮":
+      - cell "未找到匹配的车轮"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

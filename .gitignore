@@ -11,3 +11,6 @@ test-results/
 playwright-report/
 .vscode/
 wpilib/allwpilib/
+
+# session temp
+/tmp/

@@ -25,13 +25,13 @@ test.describe('Theme toggle', () => {
   });
 
   test('switches to dark mode from the navbar', async ({ page }) => {
-    await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+    await page.getByRole('button', { name: '切换到深色模式' }).click();
 
     await expect(page.locator('html')).toHaveClass(/\bdark\b/);
   });
 
   test('remembers dark mode after a reload', async ({ page }) => {
-    await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+    await page.getByRole('button', { name: '切换到深色模式' }).click();
     await expect(page.locator('html')).toHaveClass(/\bdark\b/);
     await page.reload();
 
@@ -39,8 +39,8 @@ test.describe('Theme toggle', () => {
   });
 
   test('switches back to light mode', async ({ page }) => {
-    await page.getByRole('button', { name: 'Switch to dark mode' }).click();
-    await page.getByRole('button', { name: 'Switch to light mode' }).click();
+    await page.getByRole('button', { name: '切换到深色模式' }).click();
+    await page.getByRole('button', { name: '切换到浅色模式' }).click();
 
     await expect(page.locator('html')).toHaveClass(/\blight\b/);
   });
@@ -48,7 +48,7 @@ test.describe('Theme toggle', () => {
   test('tints the browser chrome with the dark navbar color', async ({
     page,
   }) => {
-    await page.getByRole('button', { name: 'Switch to dark mode' }).click();
+    await page.getByRole('button', { name: '切换到深色模式' }).click();
 
     await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
       'content',

@@ -8,13 +8,11 @@ test.describe('Motor Calculator', () => {
 
   test('renders the restyled, sectioned input group', async ({ page }) => {
     await expect(
-      page.getByRole('heading', { name: 'Motor', exact: true }),
+      page.getByRole('heading', { name: '电机', exact: true }),
     ).toBeVisible();
+    await expect(page.getByRole('heading', { name: '电流限制' })).toBeVisible();
     await expect(
-      page.getByRole('heading', { name: 'Current Limits' }),
-    ).toBeVisible();
-    await expect(
-      page.getByRole('heading', { name: 'Voltage', exact: true }),
+      page.getByRole('heading', { name: '电压', exact: true }),
     ).toBeVisible();
 
     await expect(page.getByTestId('motor')).toBeVisible();
@@ -30,9 +28,9 @@ test.describe('Motor Calculator', () => {
     // Wait for the worker to compute the curve so the chart renders.
     await page.waitForTimeout(1000);
 
-    await expect(page.getByText('Current (A)').first()).toBeVisible();
-    await expect(page.getByText('Torque (N·m)').first()).toBeVisible();
-    await expect(page.getByText('Efficiency (%)').first()).toBeVisible();
+    await expect(page.getByText('电流（A）').first()).toBeVisible();
+    await expect(page.getByText('扭矩（N·m）').first()).toBeVisible();
+    await expect(page.getByText('效率（%）').first()).toBeVisible();
   });
 
   test('current and torque are straight lines when no current limit binds', async ({
@@ -85,7 +83,7 @@ test.describe('Motor Calculator', () => {
     await page.getByRole('option', { name: 'NEO', exact: true }).click();
     await page.getByTestId('statorLimit').fill('45');
     await page.getByTestId('supplyLimit').fill('35');
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
 
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('/motors');
@@ -111,7 +109,7 @@ test.describe('Motor Calculator', () => {
     await gearedMode.click();
     await expect(gearedMode).toHaveAttribute('aria-pressed', 'true');
 
-    await page.getByRole('button', { name: 'Copy Link' }).click();
+    await page.getByRole('button', { name: '复制链接' }).click();
     const url = await page.evaluate(() => navigator.clipboard.readText());
     expect(url).toContain('xAxisMode=geared');
 
@@ -137,9 +135,7 @@ test.describe('Motor Calculator', () => {
       .getByRole('cell')
       .nth(6);
 
-    await expect(
-      page.getByRole('button', { name: 'Max Efficiency' }),
-    ).toBeVisible();
+    await expect(page.getByRole('button', { name: '最高效率' })).toBeVisible();
     // CIM peaks at 18.8 A, comfortably under the default 60 A draw.
     await expect(cimEfficiency).toHaveText('65.4%');
 

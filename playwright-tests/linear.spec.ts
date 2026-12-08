@@ -54,7 +54,7 @@ test.describe('Linear Mechanism Calculator', () => {
 
   test('should match snapshot with ratio unit changed', async ({ page }) => {
     await page.getByTestId('selectratio').click();
-    await page.getByRole('option', { name: 'Step-up' }).click();
+    await page.getByRole('option', { name: '增速比' }).click();
     await waitForCalc(page);
     expect(
       await page.getByTestId('linear-main').ariaSnapshot(),
@@ -140,7 +140,7 @@ test.describe('Linear Mechanism Calculator', () => {
     page,
   }) => {
     await page.getByTestId('spoolType').click();
-    await page.getByRole('option', { name: '#35 Chain' }).click();
+    await page.getByRole('option', { name: '#35 链条' }).click();
     await page.getByTestId('spoolTeeth').fill('18');
     await expect(page.getByTestId('spoolPitchDiameter')).toHaveValue('2.160');
   });
@@ -389,9 +389,7 @@ test.describe('Linear Mechanism Calculator', () => {
     }) => {
       await page.getByTestId(gain).hover();
       await expect(
-        page.getByText(
-          'Rotation units are per motor shaft rotation, not per spool rotation.',
-        ),
+        page.getByText('旋转类单位以电机轴每转为基准，而不是卷筒每转。'),
       ).toBeVisible();
     });
   }
@@ -424,7 +422,7 @@ test.describe('Linear Mechanism Calculator', () => {
     await page.getByTestId('maxVelocityWarning').hover();
     await expect(
       page.getByText(
-        /This custom maximum velocity is higher than the system can achieve with the current motor, gearing, load, and limits\. Current achievable limit: \d+\.\d+ rotation\/s\./,
+        /该自定义最大速度超出当前电机、传动比、负载与限制条件下系统可达到的范围。当前可达上限：\d+\.\d+ rotation\/s。/,
       ),
     ).toBeVisible();
   });
@@ -440,7 +438,7 @@ test.describe('Linear Mechanism Calculator', () => {
     await page.getByTestId('maxAccelerationWarning').hover();
     await expect(
       page.getByText(
-        /This custom maximum acceleration is higher than the system can achieve with the current motor, gearing, load, and limits\. Current achievable limit: \d+\.\d+ m\/s(?:\^?2)\./,
+        /该自定义最大加速度超出当前电机、传动比、负载与限制条件下系统可达到的范围。当前可达上限：\d+\.\d+ m\/s(?:\^?2)。/,
       ),
     ).toBeVisible();
   });
@@ -448,7 +446,7 @@ test.describe('Linear Mechanism Calculator', () => {
   test('should match snapshot with feedbackDt magnitude changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('feedbackDt').fill('40');
     await waitForCalc(page);
@@ -462,7 +460,7 @@ test.describe('Linear Mechanism Calculator', () => {
   test('should match snapshot with feedbackDt unit changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('selectfeedbackDt').click();
     await page.getByRole('option', { name: 's', exact: true }).click();
@@ -542,8 +540,8 @@ test.describe('Linear cascade rigging', () => {
   }) => {
     await page.goto('/linear');
     await page.waitForLoadState('networkidle');
-    await page.getByText('Cascade', { exact: true }).hover();
-    await expect(page.getByText(/two-stage cascade/)).toBeVisible();
+    await page.getByText('复绕式', { exact: true }).hover();
+    await expect(page.getByText(/两级复绕式/)).toBeVisible();
   });
 });
 

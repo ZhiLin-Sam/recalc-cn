@@ -1,88 +1,88 @@
-- heading "Linear Motion Calculator" [level=1]
-- button "Copy Link":
+- heading "直线机构计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- heading "Motor & Gearing" [level=2]
-- switch "Cascade" [checked]
-- text: Cascade Motor
-- spinbutton "Motor": "1"
+  - text: 复制链接
+- heading "电机与传动" [level=2]
+- switch "复绕式" [checked]
+- text: 复绕式 电机
+- spinbutton "电机": "1"
 - combobox: Kraken X60 (FOC)
-- button "Efficiency %"
-- spinbutton "Efficiency %": "100"
-- text: Ratio
-- spinbutton "Ratio": "2"
-- combobox: Reduction
-- text: Spool
-- combobox: Custom Diameter
-- button "Spool Diameter"
-- spinbutton "Spool Diameter": "1"
+- button "效率 %"
+- spinbutton "效率 %": "100"
+- text: 传动比
+- spinbutton "传动比": "2"
+- combobox: 减速比
+- text: 卷筒
+- combobox: 自定义直径
+- button "卷筒直径"
+- spinbutton "卷筒直径": "1"
 - combobox: in
-- heading "Load & Travel" [level=2]
-- text: Load
-- spinbutton "Load": "5"
+- heading "负载与行程" [level=2]
+- text: 负载
+- spinbutton "负载": "5"
 - combobox: lbs
-- text: Angle
-- spinbutton "Angle": "90"
+- text: 角度
+- spinbutton "角度": "90"
 - combobox: deg
-- button "Travel Distance"
-- spinbutton "Travel Distance": "60"
+- button "行程"
+- spinbutton "行程": "60"
 - combobox: in
-- heading "Limits" [level=2]
-- button "Stator Limit"
-- spinbutton "Stator Limit": "80"
+- heading "限制" [level=2]
+- button "定子电流限制"
+- spinbutton "定子电流限制": "80"
 - combobox: A
-- button "Supply Limit"
-- spinbutton "Supply Limit": "60"
+- button "供电电流限制"
+- spinbutton "供电电流限制": "60"
 - combobox: A
-- button "Supply Voltage"
-- spinbutton "Supply Voltage": "12"
+- button "供电电压"
+- spinbutton "供电电压": "12"
 - combobox: V
-- button "Battery Resistance"
-- spinbutton "Battery Resistance": "0.015"
+- button "电池内阻"
+- spinbutton "电池内阻": "0.015"
 - combobox: Ohm
-- text: Max Velocity
-- switch "Custom"
-- text: Custom Guessed 264.341
+- text: 最大速度
+- switch "自定义"
+- text: 自定义 估算值 264.341
 - combobox: in/s
-- text: Max Acceleration
-- switch "Custom"
-- text: Custom Guessed 1348.326
+- text: 最大加速度
+- switch "自定义"
+- text: 自定义 估算值 1348.326
 - combobox: in/s2
-- button "LQR Tuning":
+- button "LQR 调参":
   - img
-  - heading "LQR Tuning" [level=2]
-- text: Time to Goal 0.393
+  - heading "LQR 调参" [level=2]
+- text: 到达目标时间 0.393
 - combobox: s
-- text: Stall Load 26.827
+- text: 堵转负载 26.827
 - combobox: lbs
-- text: End Error -0.014
+- text: 终点误差 -0.014
 - combobox: in
-- heading "Simulation" [level=2]
+- heading "仿真" [level=2]
 - list:
   - listitem:
-    - img "Motor Applied Voltage (V) legend icon"
-    - text: Motor Applied Voltage (V)
+    - img "位置（in） legend icon"
+    - text: 位置（in）
   - listitem:
-    - img "Position (in) legend icon"
-    - text: Position (in)
+    - img "供电电流（A） legend icon"
+    - text: 供电电流（A）
   - listitem:
-    - img "Stator Current (A) legend icon"
-    - text: Stator Current (A)
+    - img "定子电流（A） legend icon"
+    - text: 定子电流（A）
   - listitem:
-    - img "Supply Current (A) legend icon"
-    - text: Supply Current (A)
+    - img "电机施加电压（V） legend icon"
+    - text: 电机施加电压（V）
   - listitem:
-    - img "Velocity (in/s) legend icon"
-    - text: Velocity (in/s)
-- application: 0.0121 0.0621 0.1 0.131 0.171 0.211 0.25 0.29 0.331 0.37 0.411 0.45 0.493 Time (s) -90 0 90 180 270 Velocity (in/s) / Current (A) 0 20 40 60 80 Position (in)
+    - img "速度（in/s） legend icon"
+    - text: 速度（in/s）
+- application: 0.0101 0.0621 0.1 0.13 0.171 0.211 0.25 0.291 0.33 0.371 0.41 0.451 0.493 时间（s） -90 0 90 180 270 速度（in/s）/ 电流（A） 0 20 40 60 80 位置（in）
 - text: kA 0.037
 - combobox: V*s^2/m
 - text: kV 1.549
 - combobox: V*s/m
 - text: kG 0.362
 - combobox: V
-- text: Feedback kP 193.461
+- text: 反馈 kP 193.461
 - combobox: V/m
-- text: Feedback kD 8.895
+- text: 反馈 kD 8.895
 - combobox: V*s/m

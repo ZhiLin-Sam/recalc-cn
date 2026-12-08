@@ -1,38 +1,38 @@
-- heading "Gears Calculator" [level=1]
-- button "Copy Link":
+- heading "齿轮计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- text: Gear 1 Teeth
-- spinbutton "Gear 1 Teeth": "16"
-- text: Gear 2 Teeth
-- spinbutton "Gear 2 Teeth": "36"
-- text: Gear DP
-- spinbutton "Gear DP": "32"
-- text: Center Distance 0.813
+  - text: 复制链接
+- paragraph: 参数
+- text: 齿轮 1 齿数
+- spinbutton "齿轮 1 齿数": "16"
+- text: 齿轮 2 齿数
+- spinbutton "齿轮 2 齿数": "36"
+- text: 齿轮 DP
+- spinbutton "齿轮 DP": "32"
+- text: 中心距 0.813
 - combobox: in
 - img
 - paragraph:
-  - text: Many smaller gears have a different pitch diameter than their tooth count. This calculator does not account for this. For example,
+  - text: 许多小齿轮的节圆直径与其齿数并不对应。 本计算器未考虑这一点。 例如，
   - link "WCP-1720":
     - /url: https://wcproducts.com/products/wcp-1720
-  - text: has 16t but an 18t center distance — use 18t in this calculator.
+  - text: 有 16t，但中心距相当于 18t——请在本计算器中按 18t 输入。
 - table:
   - rowgroup:
-    - row "Matching COTS Gears0 In stock only":
-      - columnheader "Matching COTS Gears0 In stock only":
-        - text: Matching COTS Gears0
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品齿轮0 仅显示有货":
+      - columnheader "匹配的成品齿轮0 仅显示有货":
+        - text: 匹配的成品齿轮0
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "No matching gears found":
-      - cell "No matching gears found"
+    - row "未找到匹配的齿轮":
+      - cell "未找到匹配的齿轮"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

@@ -1,107 +1,107 @@
-- heading "Flywheel Calculator" [level=1]
-- button "Copy Link":
+- heading "飞轮计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- heading "Motors & Electrical" [level=2]
-- text: Motor
-- spinbutton "Motor": "2"
+  - text: 复制链接
+- heading "电机与电气" [level=2]
+- text: 电机
+- spinbutton "电机": "2"
 - combobox: Kraken X60 (FOC)
-- text: Efficiency (%)
-- spinbutton "Efficiency (%)": "100"
-- text: Ratio
-- spinbutton "Ratio": "1"
-- combobox: Step-up
-- text: Stator Limit
-- spinbutton "Stator Limit": "80"
+- text: 效率（%）
+- spinbutton "效率（%）": "100"
+- text: 传动比
+- spinbutton "传动比": "1"
+- combobox: 增速比
+- text: 定子电流限制
+- spinbutton "定子电流限制": "80"
 - combobox: A
-- text: Supply Limit
-- spinbutton "Supply Limit": "60"
+- text: 供电电流限制
+- spinbutton "供电电流限制": "60"
 - combobox: A
-- text: Supply Voltage
-- spinbutton "Supply Voltage": "12.6"
+- text: 供电电压
+- spinbutton "供电电压": "12.6"
 - combobox: V
-- text: Battery Resistance
-- spinbutton "Battery Resistance": "0.015"
+- text: 电池内阻
+- spinbutton "电池内阻": "0.015"
 - combobox: Ohm
-- button "LQR Tuning":
+- button "LQR 调参":
   - img
-  - heading "LQR Tuning" [level=2]
-- heading "Shooter Wheel" [level=2]
-- text: Type
-- combobox: Single Shooter Wheel + Hood
-- text: Shooter Diameter
-- spinbutton "Shooter Diameter": "4"
+  - heading "LQR 调参" [level=2]
+- heading "发射轮" [level=2]
+- text: 类型
+- combobox: 单发射轮 + 挡板
+- text: 发射轮直径
+- spinbutton "发射轮直径": "4"
 - combobox: in
-- text: Shooter Target Speed
-- spinbutton "Shooter Target Speed": "3000"
+- text: 发射轮目标转速
+- spinbutton "发射轮目标转速": "3000"
 - combobox: rpm
-- text: Shooter Weight
-- spinbutton "Shooter Weight": "1"
+- text: 发射轮重量
+- spinbutton "发射轮重量": "1"
 - combobox: lbs
-- text: Max Achievable RPM
-- spinbutton "Max Achievable RPM" [disabled]: "5784"
+- text: 可达最高转速
+- spinbutton "可达最高转速" [disabled]: "5784"
 - combobox: rpm
-- text: Shooter MOI
-- spinbutton "Shooter MOI" [disabled]: "2.000"
+- text: 发射轮转动惯量
+- spinbutton "发射轮转动惯量" [disabled]: "2.000"
 - combobox: in2*lbs
-- switch "Use Custom Shooter MOI"
-- text: Use Custom Shooter MOI
-- heading "Flywheel" [level=2]
-- switch "Enabled"
-- text: Enabled
-- heading "Projectile" [level=2]
-- text: Projectile Diameter
-- spinbutton "Projectile Diameter": "5"
+- switch "使用自定义发射轮转动惯量"
+- text: 使用自定义发射轮转动惯量
+- heading "飞轮" [level=2]
+- switch "启用"
+- text: 启用
+- heading "弹丸" [level=2]
+- text: 弹丸直径
+- spinbutton "弹丸直径": "5"
 - combobox: in
-- text: Projectile Weight
-- spinbutton "Projectile Weight": "0.5"
+- text: 弹丸重量
+- spinbutton "弹丸重量": "0.5"
 - combobox: lbs
-- text: Ball Initial Velocity
-- spinbutton "Ball Initial Velocity": "0"
+- text: 球初速度
+- spinbutton "球初速度": "0"
 - combobox: ft/s
-- text: Ball Initial Spin
-- spinbutton "Ball Initial Spin": "0"
+- text: 球初始自旋
+- spinbutton "球初始自旋": "0"
 - combobox: rpm
-- text: Ball MOI
-- spinbutton "Ball MOI" [disabled]: "1.250"
+- text: 球转动惯量
+- spinbutton "球转动惯量" [disabled]: "1.250"
 - combobox: in2*lbs
-- switch "Use Custom Ball MOI"
-- text: Use Custom Ball MOI Spinup Time 0.060
+- switch "使用自定义球转动惯量"
+- text: 使用自定义球转动惯量 加速时间 0.060
 - combobox: s
-- text: Recovery Time 0.016
+- text: 恢复时间 0.016
 - combobox: s
-- heading "Simulation" [level=2]
+- heading "仿真" [level=2]
 - list:
   - listitem:
-    - img "Angular Velocity (RPM) legend icon"
-    - text: Angular Velocity (RPM)
+    - img "供电电流（A） legend icon"
+    - text: 供电电流（A）
   - listitem:
-    - img "Battery Voltage (V) legend icon"
-    - text: Battery Voltage (V)
+    - img "定子电流（A） legend icon"
+    - text: 定子电流（A）
   - listitem:
-    - img "Stator Current (A) legend icon"
-    - text: Stator Current (A)
+    - img "电池电压（V） legend icon"
+    - text: 电池电压（V）
   - listitem:
-    - img "Supply Current (A) legend icon"
-    - text: Supply Current (A)
-- application: Time (s) Current (A) / Voltage (V) Angular Velocity (RPM) 0.00 0.01 0.01 0.02 0.02 0.03 0.03 0.04 0.04 0.05 0.05 0.06 0.06 0 40 80 120 160 0 800 1600 2400 3200
+    - img "角速度（RPM） legend icon"
+    - text: 角速度（RPM）
+- application: 时间（s） 电流（A）/ 电压（V） 角速度（RPM） 0.00 0.01 0.01 0.02 0.02 0.03 0.03 0.04 0.04 0.05 0.05 0.06 0.06 0 40 80 120 160 0 800 1600 2400 3200
 - text: kV 0.020
 - combobox: V*s/rad
 - text: kA 0.000
 - combobox: V*s^2/rad
-- text: Effective MOI 2.000
+- text: 等效转动惯量 2.000
 - combobox: in2*lbs
-- text: Feedback kP 0.0090
+- text: 反馈 kP 0.0090
 - combobox: V*s/rad
-- heading "Shot Analysis" [level=2]
-- text: Ball Exit Velocity 19.393
+- heading "发射分析" [level=2]
+- text: 球出射速度 19.393
 - combobox: ft/s
-- text: Ball Spin Rate 889
+- text: 球自旋速率 889
 - combobox: rpm
-- text: Energy to Ball 5.547
+- text: 传递到球的能量 5.547
 - combobox: J
-- text: Speed Drop 778
+- text: 转速跌落 778
 - combobox: rpm
-- text: Post-Shot Speed 2222
+- text: 射后转速 2222
 - combobox: rpm

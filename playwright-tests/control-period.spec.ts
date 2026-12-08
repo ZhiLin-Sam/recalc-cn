@@ -5,7 +5,7 @@ for (const calculator of ['linear', 'arm', 'flywheel']) {
     test.beforeEach(async ({ page }) => {
       await page.goto(`/${calculator}`);
       await page.waitForLoadState('networkidle');
-      await page.getByText('LQR Tuning').click();
+      await page.getByText('LQR 调参').click();
     });
 
     test('defaults to 1', async ({ page }) => {

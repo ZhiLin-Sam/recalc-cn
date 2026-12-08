@@ -1,72 +1,72 @@
-- heading "Belt Calculator" [level=1]
-- button "Copy Link":
+- heading "同步带计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- button "Import from Onshape"
-- switch "Use Custom Belt" [checked]
-- text: Use Custom Belt
+  - text: 复制链接
+- paragraph: 参数
+- button "从 Onshape 导入"
+- switch "使用自定义同步带" [checked]
+- text: 使用自定义同步带
 - group:
   - button "GT2 (3mm)"
   - button "HTD (5mm)"
   - button "RT25 (0.25in)"
-- text: Pitch
-- spinbutton "Pitch": "3"
+- text: 节距
+- spinbutton "节距": "3"
 - combobox: mm
-- text: Tooth Increment
-- spinbutton "Tooth Increment": "10"
-- text: Custom Belt Teeth
-- spinbutton "Custom Belt Teeth": "100"
-- text: Extra Center
-- spinbutton "Extra Center": "2"
+- text: 齿数步进
+- spinbutton "齿数步进": "10"
+- text: 自定义同步带齿数
+- spinbutton "自定义同步带齿数": "100"
+- text: 额外中心距
+- spinbutton "额外中心距": "2"
 - combobox: mm
-- text: Pulley 1 Teeth
-- spinbutton "Teeth": "20"
-- text: Pitch Diameter 0.752
+- text: 带轮 1 齿数
+- spinbutton "齿数": "20"
+- text: 节圆直径 0.752
 - combobox: in
-- text: Pulley 2 Teeth
-- spinbutton "Teeth": "40"
-- text: Pitch Diameter 1.504
+- text: 带轮 2 齿数
+- spinbutton "齿数": "40"
+- text: 节圆直径 1.504
 - combobox: in
-- text: Custom Belt
-- button "Copy Onshape"
-- button "About Onshape export":
+- text: 自定义同步带
+- button "复制 Onshape"
+- button "关于 Onshape 导出":
   - img
-- text: Belt Teeth 100 Center Distance 4.195
+- text: 同步带齿数 100 中心距 4.195
 - combobox: in
-- text: P1 Teeth in Mesh 9 P2 Teeth in Mesh 21 Pulley Clearance 3.068
+- text: P1 啮合齿数 9 P2 啮合齿数 21 带轮间隙 3.068
 - combobox: in
 - table:
   - rowgroup:
-    - row "Matching COTS Pulleys0 In stock only":
-      - columnheader "Matching COTS Pulleys0 In stock only":
-        - text: Matching COTS Pulleys0
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Width Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Width"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品带轮0 仅显示有货":
+      - columnheader "匹配的成品带轮0 仅显示有货":
+        - text: 匹配的成品带轮0
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 宽度 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "宽度"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "No matching pulleys found":
-      - cell "No matching pulleys found"
+    - row "未找到匹配的带轮":
+      - cell "未找到匹配的带轮"
 - table:
   - rowgroup:
-    - row "Matching COTS Belts3 In stock only":
-      - columnheader "Matching COTS Belts3 In stock only":
-        - text: Matching COTS Belts3
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Width Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Width"
-      - columnheader "Stock"
+    - row "匹配的成品同步带3 仅显示有货":
+      - columnheader "匹配的成品同步带3 仅显示有货":
+        - text: 匹配的成品同步带3
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 宽度 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "宽度"
+      - columnheader "库存"
   - rowgroup:
-    - row "VBeltGuys 300-3m-09 100 9 mm In stock":
+    - row "VBeltGuys 300-3m-09 100 9 mm 有货":
       - cell "VBeltGuys 300-3m-09":
         - link "VBeltGuys":
           - /url: https://www.vbeltguys.com/products/300-3m-09-synchronous-timing-belt?variant=16650668867
@@ -74,8 +74,8 @@
           - /url: https://www.vbeltguys.com/products/300-3m-09-synchronous-timing-belt?variant=16650668867
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "VBeltGuys 300-3m-15 100 15 mm In stock":
+      - cell "有货"
+    - row "VBeltGuys 300-3m-15 100 15 mm 有货":
       - cell "VBeltGuys 300-3m-15":
         - link "VBeltGuys":
           - /url: https://www.vbeltguys.com/products/300-3m-15-synchronous-timing-belt?variant=16650669059
@@ -83,8 +83,8 @@
           - /url: https://www.vbeltguys.com/products/300-3m-15-synchronous-timing-belt?variant=16650669059
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "WCP WCP-0673 100 9 mm In stock":
+      - cell "有货"
+    - row "WCP WCP-0673 100 9 mm 有货":
       - cell "WCP WCP-0673":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0673?variant=35666705186976
@@ -93,7 +93,7 @@
           - /url: https://wcproducts.com/products/wcp-0673?variant=35666705186976
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

@@ -197,7 +197,7 @@ test.describe('Chain Calculator overlapping smaller chain', () => {
 
   test('suggests the larger chain', async ({ page }) => {
     await expect(
-      page.locator('[data-slot="card-title"]', { hasText: 'Larger Chain' }),
-    ).toContainText('Suggested');
+      page.locator('[data-slot="card-title"]', { hasText: '较大链条' }),
+    ).toContainText('推荐');
   });
 });

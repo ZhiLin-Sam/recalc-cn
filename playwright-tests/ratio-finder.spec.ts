@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const FAMILIES = ['Gear', 'Belt', 'Chain', 'Planetary'] as const;
+const FAMILIES = ['齿轮', '同步带', '链条', '行星减速箱'] as const;
 
 // The worker loads the full COTS dataset and enumerates thousands of stage
 // combinations, so the first computation can take several seconds.
@@ -27,7 +27,7 @@ test.describe('Ratio Finder - per-stage transmission type', () => {
     await expect(page.getByTestId('stage-2-families')).toBeVisible();
     await expect(page.getByTestId('stage-3-families')).toBeVisible();
 
-    for (const stage of ['Stage 1', 'Stage 2', 'Stage 3']) {
+    for (const stage of ['第 1 级', '第 2 级', '第 3 级']) {
       for (const family of FAMILIES) {
         await expect(
           page.getByRole('checkbox', { name: `${stage} ${family}` }),
@@ -42,8 +42,8 @@ test.describe('Ratio Finder - per-stage transmission type', () => {
     await waitForResults(page);
     const list = page.getByTestId('gearbox-list');
 
-    for (const stage of ['Stage 1', 'Stage 2']) {
-      for (const family of ['Belt', 'Chain', 'Planetary']) {
+    for (const stage of ['第 1 级', '第 2 级']) {
+      for (const family of ['同步带', '链条', '行星减速箱']) {
         await page
           .getByRole('checkbox', { name: `${stage} ${family}` })
           .click();
@@ -51,15 +51,15 @@ test.describe('Ratio Finder - per-stage transmission type', () => {
     }
 
     // Gears-only solutions must still exist for the default 20:1 target.
-    await expect(list).toContainText('Gear', { timeout: COMPUTE_TIMEOUT });
+    await expect(list).toContainText('齿轮', { timeout: COMPUTE_TIMEOUT });
     // ...and no belt, chain, or planetary components may appear.
-    await expect(list).not.toContainText('Pulley', {
+    await expect(list).not.toContainText('同步带轮', {
       timeout: COMPUTE_TIMEOUT,
     });
-    await expect(list).not.toContainText('Sprocket', {
+    await expect(list).not.toContainText('链轮', {
       timeout: COMPUTE_TIMEOUT,
     });
-    await expect(list).not.toContainText('Planetary', {
+    await expect(list).not.toContainText('行星减速箱', {
       timeout: COMPUTE_TIMEOUT,
     });
   });
@@ -71,33 +71,39 @@ test.describe('Ratio Finder - per-stage transmission type', () => {
     const list = page.getByTestId('gearbox-list');
 
     // Stage 1 -> gears only.
-    for (const family of ['Belt', 'Chain', 'Planetary']) {
-      await page.getByRole('checkbox', { name: `Stage 1 ${family}` }).click();
+    for (const family of ['同步带', '链条', '行星减速箱']) {
+      await page.getByRole('checkbox', { name: `第 1 级 ${family}` }).click();
     }
     // Stage 2 -> chain only.
-    for (const family of ['Gear', 'Belt', 'Planetary']) {
-      await page.getByRole('checkbox', { name: `Stage 2 ${family}` }).click();
+    for (const family of ['齿轮', '同步带', '行星减速箱']) {
+      await page.getByRole('checkbox', { name: `第 2 级 ${family}` }).click();
     }
 
     // Every resulting two-stage gearbox must run gears into chain. The stage
-    // header renders as "Stage 1(Gear)" (no space before the parenthesis).
-    await expect(list.getByText(/Stage 1\s*\(Gear\)/).first()).toBeVisible({
+    // header renders as "第 1 级（齿轮）" (a full-width parenthesis, no space
+    // before it).
+    await expect(list.getByText(/第 1 级（齿轮）/).first()).toBeVisible({
       timeout: COMPUTE_TIMEOUT,
     });
-    await expect(list.getByText(/Stage 2\s*\(Chain\)/).first()).toBeVisible({
+    await expect(list.getByText(/第 2 级（链条）/).first()).toBeVisible({
       timeout: COMPUTE_TIMEOUT,
     });
-    await expect(list.getByText(/Stage 1\s*\([^)]*Belt[^)]*\)/)).toHaveCount(0);
-    await expect(list.getByText(/Stage 2\s*\([^)]*Gear[^)]*\)/)).toHaveCount(0);
+    await expect(list.getByText(/第 1 级（[^）]*同步带[^）]*）/)).toHaveCount(
+      0,
+    );
+    await expect(list.getByText(/第 2 级（[^）]*齿轮[^）]*）/)).toHaveCount(0);
   });
 
   test('auto-falls back to three stages for a ratio two stages cannot reach', async ({
     page,
   }) => {
     // A single toothed stage tops out near 14:1, so two stages cannot exceed
-    // ~196:1. Disable planetaries (which can reach high ratios in fewer stages)
+    // ~196:1. Disable planetaries (the whole family, so the exact match on
+    // "行星减速箱" keeps clear of the per-stage "第 N 级 行星减速箱" filters)
     // and target 250:1 so the three-stage fallback must kick in.
-    await page.getByRole('checkbox', { name: 'Planetaries' }).click();
+    await page
+      .getByRole('checkbox', { name: '行星减速箱', exact: true })
+      .click();
     await page.getByTestId('reduction-magnitude').fill('250');
 
     await expect(page.getByTestId('three-stage-notice')).toBeVisible({
@@ -106,6 +112,6 @@ test.describe('Ratio Finder - per-stage transmission type', () => {
     await waitForResults(page);
     // Every shown gearbox is a three-stage gearbox.
     const list = page.getByTestId('gearbox-list');
-    await expect(list.getByText(/Stage 3\s*\(/).first()).toBeVisible();
+    await expect(list.getByText(/第 3 级（/).first()).toBeVisible();
   });
 });

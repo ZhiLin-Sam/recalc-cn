@@ -1,88 +1,88 @@
-- heading "Intake Calculator" [level=1]
-- button "Copy Link":
+- heading "进料机构计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- heading "Motor & Gearing" [level=2]
-- text: Motor
-- spinbutton "Motor": "1"
+  - text: 复制链接
+- heading "电机与传动" [level=2]
+- text: 电机
+- spinbutton "电机": "1"
 - combobox: NEO
-- text: Ratio
-- spinbutton "Ratio": "4"
-- combobox: Reduction
-- heading "Roller" [level=2]
-- button "Roller Diameter"
-- spinbutton "Roller Diameter": "3"
+- text: 传动比
+- spinbutton "传动比": "4"
+- combobox: 减速比
+- heading "进料辊" [level=2]
+- button "进料辊直径"
+- spinbutton "进料辊直径": "3"
 - combobox: in
-- button "Travel Distance"
-- spinbutton "Travel Distance": "10"
+- button "行程"
+- spinbutton "行程": "10"
 - combobox: in
-- button "Stator Current Limit"
-- spinbutton "Stator Current Limit": "40"
+- button "定子电流限制"
+- spinbutton "定子电流限制": "40"
 - combobox: A
-- heading "Reverse Calculation" [level=2]
-- text: Quick set from a swerve module Drive Motor
+- heading "反向计算" [level=2]
+- text: 从转向驱动模块快速设定 驱动电机
 - combobox: Kraken X60
-- text: Module
+- text: 模块
 - combobox: MK5n
 - button "R1 15.1 ft/s"
 - button "R2 17.6 ft/s"
 - button "R3 20.1 ft/s"
-- button "Drivetrain Speed"
-- spinbutton "Drivetrain Speed": "12"
+- button "底盘速度"
+- spinbutton "底盘速度": "12"
 - combobox: ft/s
-- heading "Recommended Ratios per Motor" [level=2]
-- paragraph: The recommended ratio is the ratio at which the rollers will spin at twice the drivetrain speed.
-- text: Motor Ratio Stall Torque Thrifty Pulsar 4.09 2.54 N*m
-- button "Set"
+- heading "各电机推荐传动比" [level=2]
+- paragraph: 推荐传动比是让进料辊以两倍底盘速度旋转的传动比。
+- text: 电机 传动比 堵转扭矩 Thrifty Pulsar 4.09 2.54 N*m
+- button "应用"
 - text: Falcon 500 (FOC) 3.32 2.46 N*m
-- button "Set"
+- button "应用"
 - text: Falcon 500 3.48 2.46 N*m
-- button "Set"
+- button "应用"
 - text: Minion (Adv Hall) 4.17 2.45 N*m
-- button "Set"
+- button "应用"
 - text: NEO 550 6.39 2.44 N*m
-- button "Set"
+- button "应用"
 - text: NEO 2.0 3.22 2.41 N*m
-- button "Set"
+- button "应用"
 - text: NEO 3.22 2.41 N*m
-- button "Set"
+- button "应用"
 - text: Minion 4.20 2.41 N*m
-- button "Set"
+- button "应用"
 - text: BaneBots 550 10.53 2.37 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X60 3.31 2.37 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X44 4.23 2.32 N*m
-- button "Set"
+- button "应用"
 - text: BAG 7.19 2.31 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X60 (FOC) 3.15 2.28 N*m
-- button "Set"
+- button "应用"
 - text: Kraken X44 (FOC) 4.02 2.27 N*m
-- button "Set"
+- button "应用"
 - text: 775pro 10.22 2.14 N*m
-- button "Set"
+- button "应用"
 - text: 775 RedLine 10.64 2.13 N*m
-- button "Set"
+- button "应用"
 - text: CIM 2.91 2.04 N*m
-- button "Set"
+- button "应用"
 - text: NEO Vortex 3.72 1.99 N*m
-- button "Set"
+- button "应用"
 - text: MiniCIM 3.19 1.93 N*m
-- button "Set"
+- button "应用"
 - text: AM-9015 7.78 1.51 N*m
-- button "Set"
+- button "应用"
 - text: Snowblower 0.05 0.43 N*m
-- button "Set"
-- button "Linear Speed"
-- spinbutton "Linear Speed" [disabled]: "19.3"
+- button "应用"
+- button "线速度"
+- spinbutton "线速度" [disabled]: "19.3"
 - combobox: ft/s
-- button "Time to Goal"
-- spinbutton "Time to Goal" [disabled]: "0.04"
+- button "到达目标时间"
+- spinbutton "到达目标时间" [disabled]: "0.04"
 - combobox: s
-- text: Bore
-- group "Filter wheels by bore":
+- text: 轴孔
+- group "按轴孔筛选车轮":
   - button "1.125\" Round"
   - button "1.25\" Round"
   - button "1/2\" Hex"
@@ -96,20 +96,20 @@
   - button "8mm"
 - table:
   - rowgroup:
-    - row "Matching COTS Wheels79 In stock only":
-      - columnheader "Matching COTS Wheels79 In stock only":
-        - text: Matching COTS Wheels79
-        - switch "In stock only"
-        - text: In stock only
-    - row "Wheel Diameter Bore Type Durometer Stock":
-      - columnheader "Wheel"
-      - columnheader "Diameter"
-      - columnheader "Bore"
-      - columnheader "Type"
-      - columnheader "Durometer"
-      - columnheader "Stock"
+    - row "匹配的成品车轮79 仅显示有货":
+      - columnheader "匹配的成品车轮79 仅显示有货":
+        - text: 匹配的成品车轮79
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "车轮 直径 轴孔 类型 邵氏硬度 库存":
+      - columnheader "车轮"
+      - columnheader "直径"
+      - columnheader "轴孔"
+      - columnheader "类型"
+      - columnheader "邵氏硬度"
+      - columnheader "库存"
   - rowgroup:
-    - row "AndyMark Aluminum Omni Wheel am-4967 3.00\" 3/8\" Hex Omni — In stock":
+    - row "AndyMark Aluminum Omni Wheel am-4967 3.00\" 3/8\" Hex 全向 — 有货":
       - cell "AndyMark Aluminum Omni Wheel am-4967":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-aluminum-omni-wheel-with-3-8-hex-bore?variant=44493470138540
@@ -119,10 +119,10 @@
         - text: am-4967
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Omni"
+      - cell "全向"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark BB Mecanum Wheels am-5503 3.00\" 1/2\" Hex Mecanum — In stock":
+      - cell "有货"
+    - row "AndyMark BB Mecanum Wheels am-5503 3.00\" 1/2\" Hex 麦克纳姆 — 有货":
       - cell "AndyMark BB Mecanum Wheels am-5503":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-bb-mecanum-wheels?variant=44495308816556
@@ -132,10 +132,10 @@
         - text: am-5503
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Mecanum"
+      - cell "麦克纳姆"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark BB Mecanum Wheels am-5503L 3.00\" 1/2\" Hex Mecanum — In stock":
+      - cell "有货"
+    - row "AndyMark BB Mecanum Wheels am-5503L 3.00\" 1/2\" Hex 麦克纳姆 — 有货":
       - cell "AndyMark BB Mecanum Wheels am-5503L":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-bb-mecanum-wheels?variant=44495308849324
@@ -145,10 +145,10 @@
         - text: am-5503L
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Mecanum"
+      - cell "麦克纳姆"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark BB Mecanum Wheels am-5503R 3.00\" 1/2\" Hex Mecanum — In stock":
+      - cell "有货"
+    - row "AndyMark BB Mecanum Wheels am-5503R 3.00\" 1/2\" Hex 麦克纳姆 — 有货":
       - cell "AndyMark BB Mecanum Wheels am-5503R":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-bb-mecanum-wheels?variant=44495308882092
@@ -158,10 +158,10 @@
         - text: am-5503R
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Mecanum"
+      - cell "麦克纳姆"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark BB Mecanum Wheels am-5502 3.00\" 3/8\" Hex Mecanum — In stock":
+      - cell "有货"
+    - row "AndyMark BB Mecanum Wheels am-5502 3.00\" 3/8\" Hex 麦克纳姆 — 有货":
       - cell "AndyMark BB Mecanum Wheels am-5502":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-bb-mecanum-wheels?variant=44495308718252
@@ -171,10 +171,10 @@
         - text: am-5502
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Mecanum"
+      - cell "麦克纳姆"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark BB Mecanum Wheels am-5502L 3.00\" 3/8\" Hex Mecanum — In stock":
+      - cell "有货"
+    - row "AndyMark BB Mecanum Wheels am-5502L 3.00\" 3/8\" Hex 麦克纳姆 — 有货":
       - cell "AndyMark BB Mecanum Wheels am-5502L":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-bb-mecanum-wheels?variant=44495308751020
@@ -184,10 +184,10 @@
         - text: am-5502L
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Mecanum"
+      - cell "麦克纳姆"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark BB Mecanum Wheels am-5502R 3.00\" 3/8\" Hex Mecanum — In stock":
+      - cell "有货"
+    - row "AndyMark BB Mecanum Wheels am-5502R 3.00\" 3/8\" Hex 麦克纳姆 — 有货":
       - cell "AndyMark BB Mecanum Wheels am-5502R":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-bb-mecanum-wheels?variant=44495308783788
@@ -197,10 +197,10 @@
         - text: am-5502R
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Mecanum"
+      - cell "麦克纳姆"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3945_green 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3945_green 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Compliant Wheels am-3945_green":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391593644
@@ -210,10 +210,10 @@
         - text: am-3945_green
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3945_orange 3.00\" 1/2\" Hex Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3945_orange 3.00\" 1/2\" Hex 弹性 40A 有货":
       - cell "AndyMark Compliant Wheels am-3945_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391626412
@@ -223,10 +223,10 @@
         - text: am-3945_orange
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3945_blue 3.00\" 1/2\" Hex Compliant 50A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3945_blue 3.00\" 1/2\" Hex 弹性 50A 有货":
       - cell "AndyMark Compliant Wheels am-3945_blue":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391659180
@@ -236,10 +236,10 @@
         - text: am-3945_blue
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "50A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3945_black 3.00\" 1/2\" Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3945_black 3.00\" 1/2\" Hex 弹性 60A 有货":
       - cell "AndyMark Compliant Wheels am-3945_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391691948
@@ -249,10 +249,10 @@
         - text: am-3945_black
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3946_green 3.00\" 3/8\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3946_green 3.00\" 3/8\" Hex 弹性 35A 有货":
       - cell "AndyMark Compliant Wheels am-3946_green":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391462572
@@ -262,10 +262,10 @@
         - text: am-3946_green
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3946_orange 3.00\" 3/8\" Hex Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3946_orange 3.00\" 3/8\" Hex 弹性 40A 有货":
       - cell "AndyMark Compliant Wheels am-3946_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391495340
@@ -275,10 +275,10 @@
         - text: am-3946_orange
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3946_blue 3.00\" 3/8\" Hex Compliant 50A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3946_blue 3.00\" 3/8\" Hex 弹性 50A 有货":
       - cell "AndyMark Compliant Wheels am-3946_blue":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391528108
@@ -288,10 +288,10 @@
         - text: am-3946_blue
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "50A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-3946_black 3.00\" 3/8\" Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-3946_black 3.00\" 3/8\" Hex 弹性 60A 有货":
       - cell "AndyMark Compliant Wheels am-3946_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391560876
@@ -301,10 +301,10 @@
         - text: am-3946_black
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-4537_orange 3.00\" 5mm Hex Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-4537_orange 3.00\" 5mm Hex 弹性 40A 有货":
       - cell "AndyMark Compliant Wheels am-4537_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391364268
@@ -314,10 +314,10 @@
         - text: am-4537_orange
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Compliant Wheels am-4537_black 3.00\" 5mm Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Compliant Wheels am-4537_black 3.00\" 5mm Hex 弹性 60A 有货":
       - cell "AndyMark Compliant Wheels am-4537_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/compliant-wheels?variant=44493391429804
@@ -327,10 +327,10 @@
         - text: am-4537_black
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_black 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_black 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Compliant Wheels am-3945_35A_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-compliant-wheels?variant=44493411483820
@@ -340,10 +340,10 @@
         - text: am-3945_35A_black
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_red 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_red 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Compliant Wheels am-3945_35A_red":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-compliant-wheels?variant=44493411385516
@@ -353,10 +353,10 @@
         - text: am-3945_35A_red
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_white 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_white 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Compliant Wheels am-3945_35A_white":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-compliant-wheels?variant=44493411582124
@@ -366,10 +366,10 @@
         - text: am-3945_35A_white
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_yellow 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Compliant Wheels am-3945_35A_yellow 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Compliant Wheels am-3945_35A_yellow":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-compliant-wheels?variant=44493411680428
@@ -379,10 +379,10 @@
         - text: am-3945_35A_yellow
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_black 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_black 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Stealth Wheels am-4716_35A_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-stealth-wheels?variant=45104981508268
@@ -392,10 +392,10 @@
         - text: am-4716_35A_black
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_red 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_red 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Stealth Wheels am-4716_35A_red":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-stealth-wheels?variant=45104981442732
@@ -405,10 +405,10 @@
         - text: am-4716_35A_red
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_white 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_white 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Stealth Wheels am-4716_35A_white":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-stealth-wheels?variant=45104981573804
@@ -418,10 +418,10 @@
         - text: am-4716_35A_white
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_yellow 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Custom Colored Stealth Wheels am-4716_35A_yellow 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Custom Colored Stealth Wheels am-4716_35A_yellow":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/custom-colored-35a-durometer-stealth-wheels?variant=45104981639340
@@ -431,10 +431,10 @@
         - text: am-4716_35A_yellow
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Plastic Dualie Wheel am-4979a 3.00\" 3/8\" Hex Omni — In stock":
+      - cell "有货"
+    - row "AndyMark Plastic Dualie Wheel am-4979a 3.00\" 3/8\" Hex 全向 — 有货":
       - cell "AndyMark Plastic Dualie Wheel am-4979a":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-plastic-dualie-wheel-with-3-8-hex-bore?variant=44493468991660
@@ -444,10 +444,10 @@
         - text: am-4979a
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Omni"
+      - cell "全向"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark Plastic Omni Wheel am-4967a 3.00\" 3/8\" Hex Omni — In stock":
+      - cell "有货"
+    - row "AndyMark Plastic Omni Wheel am-4967a 3.00\" 3/8\" Hex 全向 — 有货":
       - cell "AndyMark Plastic Omni Wheel am-4967a":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/3-in-plastic-omni-wheel-with-3-8-hex-bore?variant=44493469352108
@@ -457,10 +457,10 @@
         - text: am-4967a
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Omni"
+      - cell "全向"
       - cell "—"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4716_green 3.00\" 1/2\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4716_green 3.00\" 1/2\" Hex 弹性 35A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4716_green":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373178028
@@ -470,10 +470,10 @@
         - text: am-4716_green
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4716_orange 3.00\" 1/2\" Hex Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4716_orange 3.00\" 1/2\" Hex 弹性 40A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4716_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373145260
@@ -483,10 +483,10 @@
         - text: am-4716_orange
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4716_blue 3.00\" 1/2\" Hex Compliant 50A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4716_blue 3.00\" 1/2\" Hex 弹性 50A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4716_blue":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373112492
@@ -496,10 +496,10 @@
         - text: am-4716_blue
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "50A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4716_black 3.00\" 1/2\" Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4716_black 3.00\" 1/2\" Hex 弹性 60A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4716_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373079724
@@ -509,10 +509,10 @@
         - text: am-4716_black
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4716_gray 3.00\" 1/2\" Hex Compliant 80A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4716_gray 3.00\" 1/2\" Hex 弹性 80A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4716_gray":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373046956
@@ -522,10 +522,10 @@
         - text: am-4716_gray
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "80A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4718_green 3.00\" 3/8\" Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4718_green 3.00\" 3/8\" Hex 弹性 35A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4718_green":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373505708
@@ -535,10 +535,10 @@
         - text: am-4718_green
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4718_orange 3.00\" 3/8\" Hex Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4718_orange 3.00\" 3/8\" Hex 弹性 40A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4718_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373472940
@@ -548,10 +548,10 @@
         - text: am-4718_orange
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4718_blue 3.00\" 3/8\" Hex Compliant 50A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4718_blue 3.00\" 3/8\" Hex 弹性 50A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4718_blue":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373440172
@@ -561,10 +561,10 @@
         - text: am-4718_blue
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "50A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4718_black 3.00\" 3/8\" Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4718_black 3.00\" 3/8\" Hex 弹性 60A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4718_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373407404
@@ -574,10 +574,10 @@
         - text: am-4718_black
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4718_gray 3.00\" 3/8\" Hex Compliant 80A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4718_gray 3.00\" 3/8\" Hex 弹性 80A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4718_gray":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373374636
@@ -587,10 +587,10 @@
         - text: am-4718_gray
       - cell "3.00\""
       - cell "3/8\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "80A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4717_green 3.00\" Nub Bore Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4717_green 3.00\" Nub Bore 弹性 35A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4717_green":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373341868
@@ -600,10 +600,10 @@
         - text: am-4717_green
       - cell "3.00\""
       - cell "Nub Bore"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4717_orange 3.00\" Nub Bore Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4717_orange 3.00\" Nub Bore 弹性 40A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4717_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373309100
@@ -613,10 +613,10 @@
         - text: am-4717_orange
       - cell "3.00\""
       - cell "Nub Bore"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4717_blue 3.00\" Nub Bore Compliant 50A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4717_blue 3.00\" Nub Bore 弹性 50A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4717_blue":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373276332
@@ -626,10 +626,10 @@
         - text: am-4717_blue
       - cell "3.00\""
       - cell "Nub Bore"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "50A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4717_black 3.00\" Nub Bore Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4717_black 3.00\" Nub Bore 弹性 60A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4717_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373243564
@@ -639,10 +639,10 @@
         - text: am-4717_black
       - cell "3.00\""
       - cell "Nub Bore"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4717_gray 3.00\" Nub Bore Compliant 80A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4717_gray 3.00\" Nub Bore 弹性 80A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4717_gray":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373210796
@@ -652,10 +652,10 @@
         - text: am-4717_gray
       - cell "3.00\""
       - cell "Nub Bore"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "80A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4719_green 3.00\" 5mm Hex Compliant 35A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4719_green 3.00\" 5mm Hex 弹性 35A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4719_green":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373669548
@@ -665,10 +665,10 @@
         - text: am-4719_green
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "35A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4719_orange 3.00\" 5mm Hex Compliant 40A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4719_orange 3.00\" 5mm Hex 弹性 40A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4719_orange":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373636780
@@ -678,10 +678,10 @@
         - text: am-4719_orange
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "40A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4719_blue 3.00\" 5mm Hex Compliant 50A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4719_blue 3.00\" 5mm Hex 弹性 50A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4719_blue":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373604012
@@ -691,10 +691,10 @@
         - text: am-4719_blue
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "50A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4719_black 3.00\" 5mm Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4719_black 3.00\" 5mm Hex 弹性 60A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4719_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373571244
@@ -704,10 +704,10 @@
         - text: am-4719_black
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "AndyMark Stealth and Sushi Wheels am-4719_gray 3.00\" 5mm Hex Compliant 80A In stock":
+      - cell "有货"
+    - row "AndyMark Stealth and Sushi Wheels am-4719_gray 3.00\" 5mm Hex 弹性 80A 有货":
       - cell "AndyMark Stealth and Sushi Wheels am-4719_gray":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/stealth-and-sushi-wheels?variant=44493373538476
@@ -717,10 +717,10 @@
         - text: am-4719_gray
       - cell "3.00\""
       - cell "5mm Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "80A"
-      - cell "In stock"
-    - row "REV ION Compliant Wheels REV-21-2456 3.00\" MAXSpline Compliant Medium In stock":
+      - cell "有货"
+    - row "REV ION Compliant Wheels REV-21-2456 3.00\" MAXSpline 弹性 中 有货":
       - cell "REV ION Compliant Wheels REV-21-2456":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Compliant-Wheels/
@@ -730,10 +730,10 @@
         - text: REV-21-2456
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Compliant"
-      - cell "Medium"
-      - cell "In stock"
-    - row "REV ION Compliant Wheels REV-21-2452 3.00\" MAXSpline Compliant Soft In stock":
+      - cell "弹性"
+      - cell "中"
+      - cell "有货"
+    - row "REV ION Compliant Wheels REV-21-2452 3.00\" MAXSpline 弹性 软 有货":
       - cell "REV ION Compliant Wheels REV-21-2452":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Compliant-Wheels/
@@ -743,10 +743,10 @@
         - text: REV-21-2452
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Compliant"
-      - cell "Soft"
-      - cell "In stock"
-    - row "REV ION Cone Wheels REV-21-6551 3.00\" MAXSpline Grip Hard In stock":
+      - cell "弹性"
+      - cell "软"
+      - cell "有货"
+    - row "REV ION Cone Wheels REV-21-6551 3.00\" MAXSpline 抓地 硬 有货":
       - cell "REV ION Cone Wheels REV-21-6551":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-cone-wheels
@@ -756,10 +756,10 @@
         - text: REV-21-6551
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Grip"
-      - cell "Hard"
-      - cell "In stock"
-    - row "REV ION Cone Wheels REV-21-6566 3.00\" MAXSpline Grip Medium In stock":
+      - cell "抓地"
+      - cell "硬"
+      - cell "有货"
+    - row "REV ION Cone Wheels REV-21-6566 3.00\" MAXSpline 抓地 中 有货":
       - cell "REV ION Cone Wheels REV-21-6566":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-cone-wheels
@@ -769,10 +769,10 @@
         - text: REV-21-6566
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Grip"
-      - cell "Medium"
-      - cell "In stock"
-    - row "REV ION Cone Wheels REV-21-6565 3.00\" MAXSpline Grip Soft In stock":
+      - cell "抓地"
+      - cell "中"
+      - cell "有货"
+    - row "REV ION Cone Wheels REV-21-6565 3.00\" MAXSpline 抓地 软 有货":
       - cell "REV ION Cone Wheels REV-21-6565":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-cone-wheels
@@ -782,10 +782,10 @@
         - text: REV-21-6565
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Grip"
-      - cell "Soft"
-      - cell "In stock"
-    - row "REV ION Grip Wheels REV-21-2443 3.00\" MAXSpline Grip Hard In stock":
+      - cell "抓地"
+      - cell "软"
+      - cell "有货"
+    - row "REV ION Grip Wheels REV-21-2443 3.00\" MAXSpline 抓地 硬 有货":
       - cell "REV ION Grip Wheels REV-21-2443":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Grip-Wheels/
@@ -795,10 +795,10 @@
         - text: REV-21-2443
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Grip"
-      - cell "Hard"
-      - cell "In stock"
-    - row "REV ION Grip Wheels REV-21-2438 3.00\" MAXSpline Grip Medium In stock":
+      - cell "抓地"
+      - cell "硬"
+      - cell "有货"
+    - row "REV ION Grip Wheels REV-21-2438 3.00\" MAXSpline 抓地 中 有货":
       - cell "REV ION Grip Wheels REV-21-2438":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Grip-Wheels/
@@ -808,10 +808,10 @@
         - text: REV-21-2438
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Grip"
-      - cell "Medium"
-      - cell "In stock"
-    - row "REV ION Grip Wheels REV-21-2433 3.00\" MAXSpline Grip Soft In stock":
+      - cell "抓地"
+      - cell "中"
+      - cell "有货"
+    - row "REV ION Grip Wheels REV-21-2433 3.00\" MAXSpline 抓地 软 有货":
       - cell "REV ION Grip Wheels REV-21-2433":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Grip-Wheels/
@@ -821,10 +821,10 @@
         - text: REV-21-2433
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Grip"
-      - cell "Soft"
-      - cell "In stock"
-    - row "REV ION Omni Wheels REV-21-2473 3.00\" MAXSpline Omni — In stock":
+      - cell "抓地"
+      - cell "软"
+      - cell "有货"
+    - row "REV ION Omni Wheels REV-21-2473 3.00\" MAXSpline 全向 — 有货":
       - cell "REV ION Omni Wheels REV-21-2473":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Omni-Wheels/
@@ -834,10 +834,10 @@
         - text: REV-21-2473
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Omni"
+      - cell "全向"
       - cell "—"
-      - cell "In stock"
-    - row "REV ION Traction Wheels REV-21-2423 3.00\" MAXSpline Traction Hard In stock":
+      - cell "有货"
+    - row "REV ION Traction Wheels REV-21-2423 3.00\" MAXSpline 牵引 硬 有货":
       - cell "REV ION Traction Wheels REV-21-2423":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-Traction-Wheels/
@@ -847,10 +847,10 @@
         - text: REV-21-2423
       - cell "3.00\""
       - cell "MAXSpline"
-      - cell "Traction"
-      - cell "Hard"
-      - cell "In stock"
-    - row "Thrifty Solid Urethane Wheel TTB-0334 3.00\" 1/2\" Hex Traction 45A In stock":
+      - cell "牵引"
+      - cell "硬"
+      - cell "有货"
+    - row "Thrifty Solid Urethane Wheel TTB-0334 3.00\" 1/2\" Hex 牵引 45A 有货":
       - cell "Thrifty Solid Urethane Wheel TTB-0334":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/3-inch-solid-urethane-wheel-45a-durometer?variant=51686783123755
@@ -860,10 +860,10 @@
         - text: TTB-0334
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Traction"
+      - cell "牵引"
       - cell "45A"
-      - cell "In stock"
-    - row "Thrifty Solid Urethane Wheel TTB-0367 3.00\" 1/2\" Hex Traction 60A In stock":
+      - cell "有货"
+    - row "Thrifty Solid Urethane Wheel TTB-0367 3.00\" 1/2\" Hex 牵引 60A 有货":
       - cell "Thrifty Solid Urethane Wheel TTB-0367":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/3-inch-solid-urethane-wheel-60a-durometer?variant=52960225263915
@@ -873,10 +873,10 @@
         - text: TTB-0367
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Traction"
+      - cell "牵引"
       - cell "60A"
-      - cell "In stock"
-    - row "Thrifty Thrifty Squish Wheels TTB-0066 3.00\" 1/2\" Hex Compliant — In stock":
+      - cell "有货"
+    - row "Thrifty Thrifty Squish Wheels TTB-0066 3.00\" 1/2\" Hex 弹性 — 有货":
       - cell "Thrifty Thrifty Squish Wheels TTB-0066":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/qty-4-3-inch-thrifty-squish-wheels?variant=46773773861163
@@ -886,10 +886,10 @@
         - text: TTB-0066
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "—"
-      - cell "In stock"
-    - row "Thrifty Thrifty Squish Wheels TTB-0376 3.00\" 1/2\" Hex Compliant 60A In stock":
+      - cell "有货"
+    - row "Thrifty Thrifty Squish Wheels TTB-0376 3.00\" 1/2\" Hex 弹性 60A 有货":
       - cell "Thrifty Thrifty Squish Wheels TTB-0376":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/qty-4-60a-harder-durometer-3-inch-thrifty-squish-wheels?variant=53169292312875
@@ -899,10 +899,10 @@
         - text: TTB-0376
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Compliant"
+      - cell "弹性"
       - cell "60A"
-      - cell "In stock"
-    - row "WCP 6 Spoke Straight Flex Wheel WCP-1412 3.00\" 1.25\" Round Flex 30A In stock":
+      - cell "有货"
+    - row "WCP 6 Spoke Straight Flex Wheel WCP-1412 3.00\" 1.25\" Round 柔性 30A 有货":
       - cell "WCP 6 Spoke Straight Flex Wheel WCP-1412":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1412?variant=47568248111316
@@ -912,10 +912,10 @@
         - text: WCP-1412
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "30A"
-      - cell "In stock"
-    - row "WCP 6 Spoke Straight Flex Wheel WCP-1413 3.00\" 1.25\" Round Flex 45A In stock":
+      - cell "有货"
+    - row "WCP 6 Spoke Straight Flex Wheel WCP-1413 3.00\" 1.25\" Round 柔性 45A 有货":
       - cell "WCP 6 Spoke Straight Flex Wheel WCP-1413":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1413?variant=47568333177044
@@ -925,10 +925,10 @@
         - text: WCP-1413
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "45A"
-      - cell "In stock"
-    - row "WCP 6 Spoke Straight Flex Wheel WCP-1414 3.00\" 1.25\" Round Flex 60A In stock":
+      - cell "有货"
+    - row "WCP 6 Spoke Straight Flex Wheel WCP-1414 3.00\" 1.25\" Round 柔性 60A 有货":
       - cell "WCP 6 Spoke Straight Flex Wheel WCP-1414":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1414?variant=47568431186132
@@ -938,10 +938,10 @@
         - text: WCP-1414
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "60A"
-      - cell "In stock"
-    - row "WCP 6 Spoke Straight Flex Wheel WCP-1073 3.00\" 1/2\" Hex Flex 30A In stock":
+      - cell "有货"
+    - row "WCP 6 Spoke Straight Flex Wheel WCP-1073 3.00\" 1/2\" Hex 柔性 30A 有货":
       - cell "WCP 6 Spoke Straight Flex Wheel WCP-1073":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1073?variant=47568226025684
@@ -951,10 +951,10 @@
         - text: WCP-1073
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "30A"
-      - cell "In stock"
-    - row "WCP 6 Spoke Straight Flex Wheel WCP-1074 3.00\" 1/2\" Hex Flex 45A In stock":
+      - cell "有货"
+    - row "WCP 6 Spoke Straight Flex Wheel WCP-1074 3.00\" 1/2\" Hex 柔性 45A 有货":
       - cell "WCP 6 Spoke Straight Flex Wheel WCP-1074":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1074?variant=47568233627860
@@ -964,10 +964,10 @@
         - text: WCP-1074
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "45A"
-      - cell "In stock"
-    - row "WCP 6 Spoke Straight Flex Wheel WCP-1075 3.00\" 1/2\" Hex Flex 60A In stock":
+      - cell "有货"
+    - row "WCP 6 Spoke Straight Flex Wheel WCP-1075 3.00\" 1/2\" Hex 柔性 60A 有货":
       - cell "WCP 6 Spoke Straight Flex Wheel WCP-1075":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1075?variant=47568237363412
@@ -977,10 +977,10 @@
         - text: WCP-1075
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "60A"
-      - cell "In stock"
-    - row "WCP Star Flex Wheel WCP-2204 3.00\" 1/2\" Hex Flex 30A In stock":
+      - cell "有货"
+    - row "WCP Star Flex Wheel WCP-2204 3.00\" 1/2\" Hex 柔性 30A 有货":
       - cell "WCP Star Flex Wheel WCP-2204":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2204?variant=48472352522452
@@ -990,10 +990,10 @@
         - text: WCP-2204
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "30A"
-      - cell "In stock"
-    - row "WCP Star Flex Wheel WCP-2205 3.00\" 1/2\" Hex Flex 45A In stock":
+      - cell "有货"
+    - row "WCP Star Flex Wheel WCP-2205 3.00\" 1/2\" Hex 柔性 45A 有货":
       - cell "WCP Star Flex Wheel WCP-2205":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2205?variant=48472352555220
@@ -1003,10 +1003,10 @@
         - text: WCP-2205
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "45A"
-      - cell "In stock"
-    - row "WCP Star Flex Wheel WCP-2206 3.00\" 1/2\" Hex Flex 60A In stock":
+      - cell "有货"
+    - row "WCP Star Flex Wheel WCP-2206 3.00\" 1/2\" Hex 柔性 60A 有货":
       - cell "WCP Star Flex Wheel WCP-2206":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2206?variant=48472352587988
@@ -1016,10 +1016,10 @@
         - text: WCP-2206
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "60A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-1358 3.00\" 1.25\" Round Flex 30A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-1358 3.00\" 1.25\" Round 柔性 30A 有货":
       - cell "WCP Straight Flex Wheel WCP-1358":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1358?variant=44389809881300
@@ -1029,10 +1029,10 @@
         - text: WCP-1358
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "30A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-2327 3.00\" 1.25\" Round Flex 30A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-2327 3.00\" 1.25\" Round 柔性 30A 有货":
       - cell "WCP Straight Flex Wheel WCP-2327":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2327?variant=47568435937492
@@ -1042,10 +1042,10 @@
         - text: WCP-2327
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "30A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-1359 3.00\" 1.25\" Round Flex 45A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-1359 3.00\" 1.25\" Round 柔性 45A 有货":
       - cell "WCP Straight Flex Wheel WCP-1359":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1359?variant=44579547709652
@@ -1055,10 +1055,10 @@
         - text: WCP-1359
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "45A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-2328 3.00\" 1.25\" Round Flex 45A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-2328 3.00\" 1.25\" Round 柔性 45A 有货":
       - cell "WCP Straight Flex Wheel WCP-2328":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2328?variant=47568441802964
@@ -1068,10 +1068,10 @@
         - text: WCP-2328
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "45A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-1360 3.00\" 1.25\" Round Flex 60A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-1360 3.00\" 1.25\" Round 柔性 60A 有货":
       - cell "WCP Straight Flex Wheel WCP-1360":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1360?variant=44579606429908
@@ -1081,10 +1081,10 @@
         - text: WCP-1360
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "60A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-2329 3.00\" 1.25\" Round Flex 60A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-2329 3.00\" 1.25\" Round 柔性 60A 有货":
       - cell "WCP Straight Flex Wheel WCP-2329":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2329?variant=47568443965652
@@ -1094,10 +1094,10 @@
         - text: WCP-2329
       - cell "3.00\""
       - cell "1.25\" Round"
-      - cell "Flex"
+      - cell "柔性"
       - cell "60A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-1299 3.00\" 1/2\" Hex Flex 30A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-1299 3.00\" 1/2\" Hex 柔性 30A 有货":
       - cell "WCP Straight Flex Wheel WCP-1299":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1299?variant=46045218111700
@@ -1107,10 +1107,10 @@
         - text: WCP-1299
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "30A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-1300 3.00\" 1/2\" Hex Flex 45A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-1300 3.00\" 1/2\" Hex 柔性 45A 有货":
       - cell "WCP Straight Flex Wheel WCP-1300":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1300?variant=46204859056340
@@ -1120,10 +1120,10 @@
         - text: WCP-1300
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "45A"
-      - cell "In stock"
-    - row "WCP Straight Flex Wheel WCP-1301 3.00\" 1/2\" Hex Flex 60A In stock":
+      - cell "有货"
+    - row "WCP Straight Flex Wheel WCP-1301 3.00\" 1/2\" Hex 柔性 60A 有货":
       - cell "WCP Straight Flex Wheel WCP-1301":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1301?variant=46204860760276
@@ -1133,9 +1133,9 @@
         - text: WCP-1301
       - cell "3.00\""
       - cell "1/2\" Hex"
-      - cell "Flex"
+      - cell "柔性"
       - cell "60A"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

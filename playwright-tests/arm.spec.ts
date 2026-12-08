@@ -48,7 +48,7 @@ test.describe('Arm Calculator', () => {
 
   test('should match snapshot with ratio unit changed', async ({ page }) => {
     await page.getByTestId('selectratio').click();
-    await page.getByRole('option', { name: 'Step-up' }).click();
+    await page.getByRole('option', { name: '增速比' }).click();
     await waitForCalc(page);
     expect(await page.getByTestId('arm-main').ariaSnapshot()).toMatchSnapshot({
       name: 'ratio-unit-changed.yaml',
@@ -271,7 +271,7 @@ test.describe('Arm Calculator', () => {
   test('should match snapshot with qPosition magnitude changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('qPosition').fill('5');
     await waitForCalc(page);
@@ -283,7 +283,7 @@ test.describe('Arm Calculator', () => {
   test('should match snapshot with feedbackDt magnitude changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('feedbackDt').fill('40');
     await waitForCalc(page);
@@ -295,7 +295,7 @@ test.describe('Arm Calculator', () => {
   test('should match snapshot with feedbackDt unit changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('selectfeedbackDt').click();
     await page.getByRole('option', { name: 's', exact: true }).click();
@@ -313,13 +313,13 @@ test.describe('Arm Calculator', () => {
     await expect(toggle).toBeVisible();
 
     // The grid heading should be visible immediately while loading.
-    await expect(page.getByText('Optimal Configuration Grid')).toBeVisible();
+    await expect(page.getByText('最优配置网格')).toBeVisible();
 
     // Wait for the optimizer worker to finish — the Badge switches from
     // "— configs" to "N configs" (a number) once results arrive.
     const configsBadge = page
       .locator('[data-slot="badge"]')
-      .filter({ hasText: /\d+ configs/ });
+      .filter({ hasText: /\d+ 种配置/ });
     await expect(configsBadge).toBeVisible({ timeout: 30000 });
     await expect(page.getByTestId('maximumComfortableStatorLimit')).toHaveCount(
       0,
@@ -333,7 +333,7 @@ test.describe('Arm Calculator', () => {
     // panel should already be visible.
     const selectedConfig = page.getByTestId('selected-config');
     await expect(selectedConfig).toBeVisible();
-    await expect(page.getByText('Optimal Ratio')).toBeVisible();
+    await expect(page.getByText('最优传动比')).toBeVisible();
 
     // Applying the selected configuration writes its rounded ratio and current
     // limits to the calculator inputs.
@@ -350,7 +350,7 @@ test.describe('Arm Calculator', () => {
         await selectedConfig.getByTestId('selected-config-supply').textContent()
       )?.replace('A', '') ?? '';
     const ratioInput = page.getByTestId('ratio');
-    await page.getByRole('button', { name: 'Set', exact: true }).click();
+    await page.getByRole('button', { name: '应用', exact: true }).click();
     await expect
       .poll(async () => Number(await ratioInput.inputValue()).toFixed(2))
       .toBe(expectedRatio);
@@ -368,14 +368,14 @@ test.describe('Arm Calculator', () => {
     await firstCell.click();
 
     // Selected Config panel remains visible after clicking a cell.
-    await expect(page.getByText('Selected Config')).toBeVisible();
+    await expect(page.getByText('已选配置')).toBeVisible();
   });
 
   test('warns when the arm cannot reach its goal', async ({ page }) => {
     await page.getByTestId('load').fill('1000');
     await waitForCalc(page);
     await expect(page.getByTestId('arm-main').getByRole('alert')).toContainText(
-      'Goal not reached',
+      '未到达目标',
     );
   });
 

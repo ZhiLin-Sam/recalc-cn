@@ -22,7 +22,7 @@ test.describe('Input label association', () => {
     page,
   }) => {
     await expect(
-      page.getByRole('spinbutton', { name: 'Stator Limit', exact: true }),
+      page.getByRole('spinbutton', { name: '定子电流限制', exact: true }),
     ).toHaveCount(1);
   });
 
@@ -30,25 +30,25 @@ test.describe('Input label association', () => {
     page,
   }) => {
     await expect(
-      page.getByRole('spinbutton', { name: 'Max Achievable RPM', exact: true }),
+      page.getByRole('spinbutton', { name: '可达最高转速', exact: true }),
     ).toHaveCount(1);
   });
 
   test('labels a NumberInput with exactly its own text', async ({ page }) => {
     await expect(
-      page.getByRole('spinbutton', { name: 'Efficiency (%)', exact: true }),
+      page.getByRole('spinbutton', { name: '效率（%）', exact: true }),
     ).toHaveCount(1);
   });
 
   test('labels a RatioInput with exactly its own text', async ({ page }) => {
     await expect(
-      page.getByRole('spinbutton', { name: 'Ratio', exact: true }),
+      page.getByRole('spinbutton', { name: '传动比', exact: true }),
     ).toHaveCount(1);
   });
 
   test('labels a MotorInput with exactly its own text', async ({ page }) => {
     await expect(
-      page.getByRole('spinbutton', { name: 'Motor', exact: true }),
+      page.getByRole('spinbutton', { name: '电机', exact: true }),
     ).toHaveCount(1);
   });
 
@@ -56,7 +56,7 @@ test.describe('Input label association', () => {
     page,
   }) => {
     await expect(
-      page.getByRole('spinbutton', { name: 'Stator Limit Supply Limit' }),
+      page.getByRole('spinbutton', { name: '定子电流限制 供电电流限制' }),
     ).toHaveCount(0);
   });
 

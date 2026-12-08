@@ -89,7 +89,7 @@ test.describe('Focus in forced colors mode', () => {
   });
 
   test('keeps an outline on a focused button', async ({ page }) => {
-    const button = page.getByRole('button', { name: 'Copy Link' });
+    const button = page.getByRole('button', { name: '复制链接' });
     await button.focus();
 
     await expect(button).toHaveCSS('outline-style', 'solid');
@@ -97,7 +97,7 @@ test.describe('Focus in forced colors mode', () => {
 
   test('keeps an outline on a focused input', async ({ page }) => {
     const input = page.getByRole('spinbutton', {
-      name: 'Stator Limit',
+      name: '定子电流限制',
       exact: true,
     });
     await input.focus();
@@ -110,7 +110,7 @@ test.describe('Card lift motion', () => {
   const card = (page: Page) =>
     page
       .getByTestId('entrypoint')
-      .getByRole('link', { name: 'Belt Calculator' })
+      .getByRole('link', { name: '同步带计算器' })
       .locator('div')
       .first();
 

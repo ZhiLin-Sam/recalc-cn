@@ -21,7 +21,7 @@ function revRow(page: Page) {
 test.describe('COTS stock status', () => {
   test('shows parts the store has as in stock', async ({ page }) => {
     await page.goto('/chains');
-    await expect(page.getByText('In stock').first()).toBeVisible();
+    await expect(page.getByText('有货').first()).toBeVisible();
   });
 
   test('shows parts the store cannot sell as out of stock', async ({
@@ -31,30 +31,30 @@ test.describe('COTS stock status', () => {
       fulfillStock(route, OUT_OF_STOCK),
     );
     await page.goto('/chains');
-    await expect(page.getByText('Out of stock').first()).toBeVisible();
+    await expect(page.getByText('缺货').first()).toBeVisible();
   });
 
   test('shows parts sold without inventory as backorder', async ({ page }) => {
     await page.route(STOREFRONT_API, (route) => fulfillStock(route, BACKORDER));
     await page.goto('/chains');
-    await expect(page.getByText('Backorder').first()).toBeVisible();
+    await expect(page.getByText('补货中').first()).toBeVisible();
   });
 
   test('shows a dash for parts the store no longer lists', async ({ page }) => {
     await page.route(STOREFRONT_API, (route) => fulfillStock(route, null));
     await page.goto('/chains');
-    await expect(page.getByLabel('Stock unknown').first()).toBeVisible();
+    await expect(page.getByLabel('库存未知').first()).toBeVisible();
   });
 
   test('shows a dash when the store request fails', async ({ page }) => {
     await page.route(STOREFRONT_API, (route) => route.abort());
     await page.goto('/chains');
-    await expect(page.getByLabel('Stock unknown').first()).toBeVisible();
+    await expect(page.getByLabel('库存未知').first()).toBeVisible();
   });
 
   test('shows REV parts in stock from the REV feed', async ({ page }) => {
     await page.goto('/chains');
-    await expect(revRow(page).getByText('In stock')).toBeVisible();
+    await expect(revRow(page).getByText('有货')).toBeVisible();
   });
 
   test('shows REV parts the feed lists as out of stock', async ({ page }) => {
@@ -62,13 +62,13 @@ test.describe('COTS stock status', () => {
       fulfillRevFeed(route, 'Out of Stock'),
     );
     await page.goto('/chains');
-    await expect(revRow(page).getByText('Out of stock')).toBeVisible();
+    await expect(revRow(page).getByText('缺货')).toBeVisible();
   });
 
   test('shows a dash for REV parts when the feed fails', async ({ page }) => {
     await page.route(REV_FEED_URL, (route) => route.abort());
     await page.goto('/chains');
-    await expect(revRow(page).getByLabel('Stock unknown')).toBeVisible();
+    await expect(revRow(page).getByLabel('库存未知')).toBeVisible();
   });
 
   test('makes one stock request per vendor', async ({ page }) => {
@@ -81,13 +81,13 @@ test.describe('COTS stock status', () => {
     });
     await page.goto('/chains');
     await page.waitForLoadState('networkidle');
-    await expect(revRow(page).getByText('In stock')).toBeVisible();
+    await expect(revRow(page).getByText('有货')).toBeVisible();
     expect(hosts.length).toBe(new Set(hosts).size);
   });
 });
 
 function inStockOnly(page: Page) {
-  return page.getByRole('switch', { name: 'In stock only' });
+  return page.getByRole('switch', { name: '仅显示有货' });
 }
 
 test.describe('In stock only toggle', () => {
@@ -113,17 +113,17 @@ test.describe('In stock only toggle', () => {
       fulfillStock(route, OUT_OF_STOCK),
     );
     await page.goto('/chains');
-    await expect(page.getByText('Out of stock').first()).toBeVisible();
+    await expect(page.getByText('缺货').first()).toBeVisible();
     await inStockOnly(page).click();
-    await expect(page.getByText('Out of stock')).toHaveCount(0);
+    await expect(page.getByText('缺货')).toHaveCount(0);
   });
 
   test('hides backorder parts', async ({ page }) => {
     await page.route(STOREFRONT_API, (route) => fulfillStock(route, BACKORDER));
     await page.goto('/chains');
-    await expect(page.getByText('Backorder').first()).toBeVisible();
+    await expect(page.getByText('补货中').first()).toBeVisible();
     await inStockOnly(page).click();
-    await expect(page.getByText('Backorder')).toHaveCount(0);
+    await expect(page.getByText('补货中')).toHaveCount(0);
   });
 
   test('keeps in stock parts', async ({ page }) => {
@@ -131,17 +131,17 @@ test.describe('In stock only toggle', () => {
       fulfillStock(route, OUT_OF_STOCK),
     );
     await page.goto('/chains');
-    await expect(revRow(page).getByText('In stock')).toBeVisible();
+    await expect(revRow(page).getByText('有货')).toBeVisible();
     await inStockOnly(page).click();
-    await expect(revRow(page).getByText('In stock')).toBeVisible();
+    await expect(revRow(page).getByText('有货')).toBeVisible();
   });
 
   test('keeps parts with unknown stock', async ({ page }) => {
     await page.route(STOREFRONT_API, (route) => route.abort());
     await page.goto('/chains');
-    await expect(page.getByLabel('Stock unknown').first()).toBeVisible();
+    await expect(page.getByLabel('库存未知').first()).toBeVisible();
     await inStockOnly(page).click();
-    await expect(page.getByLabel('Stock unknown').first()).toBeVisible();
+    await expect(page.getByLabel('库存未知').first()).toBeVisible();
   });
 
   test('shows hidden parts again when turned off', async ({ page }) => {
@@ -150,8 +150,8 @@ test.describe('In stock only toggle', () => {
     );
     await page.goto('/chains');
     await inStockOnly(page).click();
-    await expect(page.getByText('Out of stock')).toHaveCount(0);
+    await expect(page.getByText('缺货')).toHaveCount(0);
     await inStockOnly(page).click();
-    await expect(page.getByText('Out of stock').first()).toBeVisible();
+    await expect(page.getByText('缺货').first()).toBeVisible();
   });
 });

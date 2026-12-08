@@ -1,56 +1,56 @@
-- heading "Chain Calculator" [level=1]
-- button "Copy Link":
+- heading "链传动计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- switch "Allow Half Links" [checked]
-- text: Allow Half Links
+  - text: 复制链接
+- paragraph: 参数
+- switch "允许半节链" [checked]
+- text: 允许半节链
 - group:
   - button "#25"
   - button "#35"
   - button "8mm"
-- text: Pitch
-- spinbutton "Pitch": "0.375"
+- text: 节距
+- spinbutton "节距": "0.375"
 - combobox: in
-- text: Desired Center
-- spinbutton "Desired Center": "8"
+- text: 目标中心距
+- spinbutton "目标中心距": "8"
 - combobox: in
-- text: Extra Center
-- spinbutton "Extra Center": "1"
+- text: 额外中心距
+- spinbutton "额外中心距": "1"
 - combobox: in
-- text: Sprocket 1 Teeth
-- spinbutton "Teeth": "20"
-- text: Pitch Diameter 2.397
+- text: 链轮 1 齿数
+- spinbutton "齿数": "20"
+- text: 节圆直径 2.397
 - combobox: in
-- text: Sprocket 2 Teeth
-- spinbutton "Teeth": "40"
-- text: Pitch Diameter 4.780
+- text: 链轮 2 齿数
+- spinbutton "齿数": "40"
+- text: 节圆直径 4.780
 - combobox: in
-- text: Smaller Chain
+- text: 较小链条
 - img
-- text: Suggested Chain Links 73 Center Distance 8.973
+- text: 推荐 链节数 73 中心距 8.973
 - combobox: in
-- text: Error -0.027
+- text: 误差 -0.027
 - combobox: in
-- text: Larger Chain Chain Links 74 Center Distance 9.163
+- text: 较大链条 链节数 74 中心距 9.163
 - combobox: in
-- text: Error 0.163
+- text: 误差 0.163
 - combobox: in
 - table:
   - rowgroup:
-    - row "Matching COTS Sprockets In stock only":
-      - columnheader "Matching COTS Sprockets In stock only":
-        - text: Matching COTS Sprockets
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品链轮 仅显示有货":
+      - columnheader "匹配的成品链轮 仅显示有货":
+        - text: 匹配的成品链轮
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "REV REV-21-3712 20 1/2\" Hex In stock":
+    - row "REV REV-21-3712 20 1/2\" Hex 有货":
       - cell "REV REV-21-3712":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-35-Sprockets/
@@ -59,8 +59,8 @@
           - /url: https://www.revrobotics.com/ION-35-Sprockets/
       - cell "20"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "REV REV-21-3716 20 MAXSpline In stock":
+      - cell "有货"
+    - row "REV REV-21-3716 20 MAXSpline 有货":
       - cell "REV REV-21-3716":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-35-Sprockets/
@@ -69,10 +69,10 @@
           - /url: https://www.revrobotics.com/ION-35-Sprockets/
       - cell "20"
       - cell "MAXSpline"
-      - cell "In stock"
+      - cell "有货"
     - row:
       - cell
-    - row "AndyMark am-4795 40 1.125\" Round In stock":
+    - row "AndyMark am-4795 40 1.125\" Round 有货":
       - cell "AndyMark am-4795":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/35-series-bearing-bore-plate-sprockets?variant=44495359901868
@@ -81,8 +81,8 @@
           - /url: https://www.andymark.com/products/35-series-bearing-bore-plate-sprockets?variant=44495359901868
       - cell "40"
       - cell "1.125\" Round"
-      - cell "In stock"
-    - row "AndyMark am-4795_black 40 1.125\" Round In stock":
+      - cell "有货"
+    - row "AndyMark am-4795_black 40 1.125\" Round 有货":
       - cell "AndyMark am-4795_black":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/35-series-bearing-bore-plate-sprockets?variant=44495359934636
@@ -91,8 +91,8 @@
           - /url: https://www.andymark.com/products/35-series-bearing-bore-plate-sprockets?variant=44495359934636
       - cell "40"
       - cell "1.125\" Round"
-      - cell "In stock"
-    - row "REV REV-21-3721 40 MAXSpline In stock":
+      - cell "有货"
+    - row "REV REV-21-3721 40 MAXSpline 有货":
       - cell "REV REV-21-3721":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-35-Sprockets/
@@ -101,7 +101,7 @@
           - /url: https://www.revrobotics.com/ION-35-Sprockets/
       - cell "40"
       - cell "MAXSpline"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

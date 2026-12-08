@@ -362,7 +362,7 @@ test.describe('Flywheel Calculator', () => {
 
   test('should match snapshot with ratio unit changed', async ({ page }) => {
     await page.getByTestId('selectratio').click();
-    await page.getByRole('option', { name: 'Step-up' }).click();
+    await page.getByRole('option', { name: '增速比' }).click();
     await waitForCalc(page);
     expect(
       await page.getByTestId('flywheel-main').ariaSnapshot(),
@@ -390,7 +390,7 @@ test.describe('Flywheel Calculator', () => {
     await page.getByTestId('flywheelEnabled').click();
     await page.getByTestId('flywheelToShooterRatio').fill('2');
     await page.getByTestId('selectflywheelToShooterRatio').click();
-    await page.getByRole('option', { name: 'Step-up' }).click();
+    await page.getByRole('option', { name: '增速比' }).click();
     await waitForCalc(page);
     expect(
       await page.getByTestId('flywheel-main').ariaSnapshot(),
@@ -501,9 +501,7 @@ test.describe('Flywheel Calculator', () => {
     page,
   }) => {
     await page.getByTestId('shooterMode').click();
-    await page
-      .getByRole('option', { name: 'Compound (Single + Dual)' })
-      .click();
+    await page.getByRole('option', { name: '复合式（单轮 + 双轮）' }).click();
     await waitForCalc(page);
     expect(
       await page.getByTestId('flywheel-main').ariaSnapshot(),
@@ -539,7 +537,7 @@ test.describe('Flywheel Calculator', () => {
   test('should match snapshot with qVelocity magnitude changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('qVelocity').fill('100');
     await waitForCalc(page);
@@ -553,7 +551,7 @@ test.describe('Flywheel Calculator', () => {
   test('should match snapshot with feedbackDt magnitude changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('feedbackDt').fill('40');
     await waitForCalc(page);
@@ -567,7 +565,7 @@ test.describe('Flywheel Calculator', () => {
   test('should match snapshot with feedbackDt unit changed', async ({
     page,
   }) => {
-    await page.getByText('LQR Tuning').click();
+    await page.getByText('LQR 调参').click();
     await page.waitForTimeout(300);
     await page.getByTestId('selectfeedbackDt').click();
     await page.getByRole('option', { name: 's', exact: true }).click();
@@ -587,13 +585,13 @@ test.describe('Flywheel Calculator', () => {
     await expect(toggle).toBeVisible();
 
     // The grid heading should be visible immediately while loading.
-    await expect(page.getByText('Optimal Configuration Grid')).toBeVisible();
+    await expect(page.getByText('最优配置网格')).toBeVisible();
 
     // Wait for the optimizer worker to finish — the Badge switches from "— configs"
     // to "N configs" (a number) once results arrive.
     const configsBadge = page
       .locator('[data-slot="badge"]')
-      .filter({ hasText: /\d+ configs/ });
+      .filter({ hasText: /\d+ 种配置/ });
     await expect(configsBadge).toBeVisible({ timeout: 30000 });
     await expect(page.getByTestId('maximumComfortableStatorLimit')).toHaveCount(
       0,
@@ -607,7 +605,7 @@ test.describe('Flywheel Calculator', () => {
     // panel should already be visible.
     const selectedConfig = page.getByTestId('selected-config');
     await expect(selectedConfig).toBeVisible();
-    await expect(page.getByText('Optimal Ratio')).toBeVisible();
+    await expect(page.getByText('最优传动比')).toBeVisible();
 
     // Applying the selected configuration writes its rounded ratio and current
     // limits to the calculator inputs.
@@ -624,7 +622,7 @@ test.describe('Flywheel Calculator', () => {
         await selectedConfig.getByTestId('selected-config-supply').textContent()
       )?.replace('A', '') ?? '';
     const ratioInput = page.getByTestId('ratio');
-    await page.getByRole('button', { name: 'Set', exact: true }).click();
+    await page.getByRole('button', { name: '应用', exact: true }).click();
     await expect
       .poll(async () => Number(await ratioInput.inputValue()).toFixed(2))
       .toBe(expectedRatio);
@@ -642,7 +640,7 @@ test.describe('Flywheel Calculator', () => {
     await firstCell.click();
 
     // Selected Config panel remains visible after clicking a cell.
-    await expect(page.getByText('Selected Config')).toBeVisible();
+    await expect(page.getByText('已选配置')).toBeVisible();
   });
 
   test('recommends the same configuration regardless of the current ratio', async ({
@@ -650,7 +648,7 @@ test.describe('Flywheel Calculator', () => {
   }) => {
     const recommendedRatio = async () => {
       await expect(
-        page.locator('[data-slot="badge"]').filter({ hasText: /\d+ configs/ }),
+        page.locator('[data-slot="badge"]').filter({ hasText: /\d+ 种配置/ }),
       ).toBeVisible({ timeout: 30000 });
       return page
         .getByTestId('selected-config')

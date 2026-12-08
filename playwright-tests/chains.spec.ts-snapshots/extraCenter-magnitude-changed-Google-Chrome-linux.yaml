@@ -1,56 +1,56 @@
-- heading "Chain Calculator" [level=1]
-- button "Copy Link":
+- heading "链传动计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- switch "Allow Half Links"
-- text: Allow Half Links
+  - text: 复制链接
+- paragraph: 参数
+- switch "允许半节链"
+- text: 允许半节链
 - group:
   - button "#25"
   - button "#35"
   - button "8mm"
-- text: Pitch
-- spinbutton "Pitch": "0.25"
+- text: 节距
+- spinbutton "节距": "0.25"
 - combobox: in
-- text: Desired Center
-- spinbutton "Desired Center": "5"
+- text: 目标中心距
+- spinbutton "目标中心距": "5"
 - combobox: in
-- text: Extra Center
-- spinbutton "Extra Center": "1"
+- text: 额外中心距
+- spinbutton "额外中心距": "1"
 - combobox: in
-- text: Sprocket 1 Teeth
-- spinbutton "Teeth": "16"
-- text: Pitch Diameter 1.281
+- text: 链轮 1 齿数
+- spinbutton "齿数": "16"
+- text: 节圆直径 1.281
 - combobox: in
-- text: Sprocket 2 Teeth
-- spinbutton "Teeth": "36"
-- text: Pitch Diameter 2.868
+- text: 链轮 2 齿数
+- spinbutton "齿数": "36"
+- text: 节圆直径 2.868
 - combobox: in
-- text: Smaller Chain
+- text: 较小链条
 - img
-- text: Suggested Chain Links 66 Center Distance 5.936
+- text: 推荐 链节数 66 中心距 5.936
 - combobox: in
-- text: Error -0.064
+- text: 误差 -0.064
 - combobox: in
-- text: Larger Chain Chain Links 68 Center Distance 6.189
+- text: 较大链条 链节数 68 中心距 6.189
 - combobox: in
-- text: Error 0.189
+- text: 误差 0.189
 - combobox: in
 - table:
   - rowgroup:
-    - row "Matching COTS Sprockets In stock only":
-      - columnheader "Matching COTS Sprockets In stock only":
-        - text: Matching COTS Sprockets
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品链轮 仅显示有货":
+      - columnheader "匹配的成品链轮 仅显示有货":
+        - text: 匹配的成品链轮
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "REV REV-21-2012 16 1/2\" Hex In stock":
+    - row "REV REV-21-2012 16 1/2\" Hex 有货":
       - cell "REV REV-21-2012":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-25-Sprockets/
@@ -59,8 +59,8 @@
           - /url: https://www.revrobotics.com/ION-25-Sprockets/
       - cell "16"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "REV REV-21-2016 16 1/2\" Hex In stock":
+      - cell "有货"
+    - row "REV REV-21-2016 16 1/2\" Hex 有货":
       - cell "REV REV-21-2016":
         - link "REV":
           - /url: https://www.revrobotics.com/ION-25-Sprockets/
@@ -69,8 +69,8 @@
           - /url: https://www.revrobotics.com/ION-25-Sprockets/
       - cell "16"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP 217-2643 16 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP 217-2643 16 1/2\" Hex 有货":
       - cell "WCP 217-2643":
         - link "WCP":
           - /url: https://wcproducts.com/products/217-2643?variant=35666587451552
@@ -79,8 +79,8 @@
           - /url: https://wcproducts.com/products/217-2643?variant=35666587451552
       - cell "16"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0087 16 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0087 16 1/2\" Hex 有货":
       - cell "WCP WCP-0087":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0087?variant=35666721800352
@@ -89,8 +89,8 @@
           - /url: https://wcproducts.com/products/wcp-0087?variant=35666721800352
       - cell "16"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0558 16 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0558 16 1/2\" Hex 有货":
       - cell "WCP WCP-0558":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0558?variant=43542919020756
@@ -99,8 +99,8 @@
           - /url: https://wcproducts.com/products/wcp-0558?variant=43542919020756
       - cell "16"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0578 16 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0578 16 1/2\" Hex 有货":
       - cell "WCP WCP-0578":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0578?variant=43542918496468
@@ -109,8 +109,8 @@
           - /url: https://wcproducts.com/products/wcp-0578?variant=43542918496468
       - cell "16"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP 217-5833 16 3/8\" Hex In stock":
+      - cell "有货"
+    - row "WCP 217-5833 16 3/8\" Hex 有货":
       - cell "WCP 217-5833":
         - link "WCP":
           - /url: https://wcproducts.com/products/217-5833?variant=35666700107936
@@ -119,10 +119,10 @@
           - /url: https://wcproducts.com/products/217-5833?variant=35666700107936
       - cell "16"
       - cell "3/8\" Hex"
-      - cell "In stock"
+      - cell "有货"
     - row:
       - cell
-    - row "Thrifty TTB-0248 36 1.125\" Round In stock":
+    - row "Thrifty TTB-0248 36 1.125\" Round 有货":
       - cell "Thrifty TTB-0248":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/25-chain-billet-sprockets?variant=50088769683755
@@ -131,8 +131,8 @@
           - /url: https://www.thethriftybot.com/products/25-chain-billet-sprockets?variant=50088769683755
       - cell "36"
       - cell "1.125\" Round"
-      - cell "In stock"
-    - row "Thrifty TTB-0274 36 1.125\" Round In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0274 36 1.125\" Round 有货":
       - cell "Thrifty TTB-0274":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/25-flat-plate-sprockets?variant=50096753475883
@@ -141,8 +141,8 @@
           - /url: https://www.thethriftybot.com/products/25-flat-plate-sprockets?variant=50096753475883
       - cell "36"
       - cell "1.125\" Round"
-      - cell "In stock"
-    - row "WCP WCP-2106 36 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-2106 36 1/2\" Hex 有货":
       - cell "WCP WCP-2106":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2106?variant=46995776733396
@@ -151,8 +151,8 @@
           - /url: https://wcproducts.com/products/wcp-2106?variant=46995776733396
       - cell "36"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-1992 36 HXL In stock":
+      - cell "有货"
+    - row "WCP WCP-1992 36 HXL 有货":
       - cell "WCP WCP-1992":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1992?variant=47618120548564
@@ -161,7 +161,7 @@
           - /url: https://wcproducts.com/products/wcp-1992?variant=47618120548564
       - cell "36"
       - cell "HXL"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。

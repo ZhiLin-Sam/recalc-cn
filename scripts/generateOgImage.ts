@@ -92,7 +92,7 @@ function buildHtml(logoMarkup: string): string {
       <div class="glow"></div>
       <div class="logo">${logoMarkup}</div>
       <div class="wordmark">ReCalc</div>
-      <div class="tagline">FRC &amp; FTC Robotics Design Calculator &amp; Simulator</div>
+      <div class="tagline">FRC 与 FTC 机器人设计计算器与仿真器</div>
     </div>
   </body>
 </html>`;

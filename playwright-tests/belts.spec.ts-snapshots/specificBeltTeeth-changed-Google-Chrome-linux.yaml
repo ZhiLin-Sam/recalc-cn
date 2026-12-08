@@ -1,57 +1,57 @@
-- heading "Belt Calculator" [level=1]
-- button "Copy Link":
+- heading "同步带计算器" [level=1]
+- button "复制链接":
   - img
   - img
-  - text: Copy Link
-- paragraph: Parameters
-- button "Import from Onshape"
-- switch "Use Custom Belt" [checked]
-- text: Use Custom Belt
+  - text: 复制链接
+- paragraph: 参数
+- button "从 Onshape 导入"
+- switch "使用自定义同步带" [checked]
+- text: 使用自定义同步带
 - group:
   - button "GT2 (3mm)"
   - button "HTD (5mm)"
   - button "RT25 (0.25in)"
-- text: Pitch
-- spinbutton "Pitch": "5"
+- text: 节距
+- spinbutton "节距": "5"
 - combobox: mm
-- text: Tooth Increment
-- spinbutton "Tooth Increment": "5"
-- text: Custom Belt Teeth
-- spinbutton "Custom Belt Teeth": "100"
-- text: Extra Center
-- spinbutton "Extra Center": "0"
+- text: 齿数步进
+- spinbutton "齿数步进": "5"
+- text: 自定义同步带齿数
+- spinbutton "自定义同步带齿数": "100"
+- text: 额外中心距
+- spinbutton "额外中心距": "0"
 - combobox: mm
-- text: Pulley 1 Teeth
-- spinbutton "Teeth": "16"
-- text: Pitch Diameter 1.003
+- text: 带轮 1 齿数
+- spinbutton "齿数": "16"
+- text: 节圆直径 1.003
 - combobox: in
-- text: Pulley 2 Teeth
-- spinbutton "Teeth": "24"
-- text: Pitch Diameter 1.504
+- text: 带轮 2 齿数
+- spinbutton "齿数": "24"
+- text: 节圆直径 1.504
 - combobox: in
-- text: Custom Belt
-- button "Copy Onshape"
-- button "About Onshape export":
+- text: 自定义同步带
+- button "复制 Onshape"
+- button "关于 Onshape 导出":
   - img
-- text: Belt Teeth 100 Center Distance 7.870
+- text: 同步带齿数 100 中心距 7.870
 - combobox: in
-- text: P1 Teeth in Mesh 7 P2 Teeth in Mesh 12 Pulley Clearance 6.617
+- text: P1 啮合齿数 7 P2 啮合齿数 12 带轮间隙 6.617
 - combobox: in
 - table:
   - rowgroup:
-    - row "Matching COTS Pulleys20 In stock only":
-      - columnheader "Matching COTS Pulleys20 In stock only":
-        - text: Matching COTS Pulleys20
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Width Bore Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Width"
-      - columnheader "Bore"
-      - columnheader "Stock"
+    - row "匹配的成品带轮20 仅显示有货":
+      - columnheader "匹配的成品带轮20 仅显示有货":
+        - text: 匹配的成品带轮20
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 宽度 轴孔 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "宽度"
+      - columnheader "轴孔"
+      - columnheader "库存"
   - rowgroup:
-    - row "Swyft SR-PULLEY-HTD5mm-16T-HEX-01 16 9 mm 1/2\" Hex In stock":
+    - row "Swyft SR-PULLEY-HTD5mm-16T-HEX-01 16 9 mm 1/2\" Hex 有货":
       - cell "Swyft SR-PULLEY-HTD5mm-16T-HEX-01":
         - link "Swyft":
           - /url: https://shop.swyftrobotics.com/products/htd-5mm-pulleys?variant=53836933202214
@@ -61,8 +61,8 @@
       - cell "16"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-1802 16 9 mm SplineXS In stock":
+      - cell "有货"
+    - row "WCP WCP-1802 16 9 mm SplineXS 有货":
       - cell "WCP WCP-1802":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1802?variant=46086828490964
@@ -72,8 +72,8 @@
       - cell "16"
       - cell "9 mm"
       - cell "SplineXS"
-      - cell "In stock"
-    - row "WCP WCP-1804 16 15 mm SplineXS In stock":
+      - cell "有货"
+    - row "WCP WCP-1804 16 15 mm SplineXS 有货":
       - cell "WCP WCP-1804":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1804?variant=46086836322516
@@ -83,10 +83,10 @@
       - cell "16"
       - cell "15 mm"
       - cell "SplineXS"
-      - cell "In stock"
+      - cell "有货"
     - row "24T":
       - cell "24T"
-    - row "AndyMark am-3403 24 9 mm 1/2\" Hex In stock":
+    - row "AndyMark am-3403 24 9 mm 1/2\" Hex 有货":
       - cell "AndyMark am-3403":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/24t-plastic-htd-pulleys?variant=44493442351276
@@ -96,8 +96,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-4625 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-4625 24 9 mm 1/2\" Hex 有货":
       - cell "AndyMark am-4625":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/24-tooth-0-5-in-hex-bore-5-mm-htd-9-mm-wide-aluminum-pulley?variant=44493476659372
@@ -107,8 +107,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-4626 24 18 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-4626 24 18 mm 1/2\" Hex 有货":
       - cell "AndyMark am-4626":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/24-tooth-0-5-in-hex-bore-5-mm-htd-18-mm-wide-aluminum-pulley?variant=44493476626604
@@ -118,8 +118,8 @@
       - cell "24"
       - cell "18 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "AndyMark am-3402 24 9 mm 3/8\" Hex In stock":
+      - cell "有货"
+    - row "AndyMark am-3402 24 9 mm 3/8\" Hex 有货":
       - cell "AndyMark am-3402":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/24t-plastic-htd-pulleys?variant=44493442318508
@@ -129,8 +129,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "3/8\" Hex"
-      - cell "In stock"
-    - row "LastAnvil LA-240108 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "LastAnvil LA-240108 24 9 mm 1/2\" Hex 有货":
       - cell "LastAnvil LA-240108":
         - link "LastAnvil":
           - /url: https://www.lastanvil.com/products/pulley-htd-5-mm?variant=42303470469326
@@ -140,8 +140,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "LastAnvil LA-240328 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "LastAnvil LA-240328 24 9 mm 1/2\" Hex 有货":
       - cell "LastAnvil LA-240328":
         - link "LastAnvil":
           - /url: https://www.lastanvil.com/products/reinforced-htd-pulley-5mm?variant=42837321056462
@@ -151,8 +151,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "LastAnvil LA-260165 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "LastAnvil LA-260165 24 9 mm 1/2\" Hex 有货":
       - cell "LastAnvil LA-260165":
         - link "LastAnvil":
           - /url: https://www.lastanvil.com/products/pulley-htd-5-mm?variant=48374220357838
@@ -162,8 +162,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "Swyft SR-PULLEY-HTD5mm-24T-HEX-01 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "Swyft SR-PULLEY-HTD5mm-24T-HEX-01 24 9 mm 1/2\" Hex 有货":
       - cell "Swyft SR-PULLEY-HTD5mm-24T-HEX-01":
         - link "Swyft":
           - /url: https://shop.swyftrobotics.com/products/htd-5mm-pulleys?variant=53836933267750
@@ -173,8 +173,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "Thrifty TTB-0348 24 9.5 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0348 24 9.5 mm 1/2\" Hex 有货":
       - cell "Thrifty TTB-0348":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/1-2-hex-pulleys?variant=51701134000427
@@ -184,8 +184,8 @@
       - cell "24"
       - cell "9.5 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "Thrifty TTB-0126 24 18.5 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0126 24 18.5 mm 1/2\" Hex 有货":
       - cell "Thrifty TTB-0126":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/1-2-hex-pulleys?variant=51713641185579
@@ -195,8 +195,8 @@
       - cell "24"
       - cell "18.5 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "Thrifty TTB-0341 24 9.5 mm SplineXS In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0341 24 9.5 mm SplineXS 有货":
       - cell "Thrifty TTB-0341":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/kraken-spline-pulleys?variant=51701127053611
@@ -206,8 +206,8 @@
       - cell "24"
       - cell "9.5 mm"
       - cell "SplineXS"
-      - cell "In stock"
-    - row "Thrifty TTB-0342 24 18.5 mm SplineXS In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0342 24 18.5 mm SplineXS 有货":
       - cell "Thrifty TTB-0342":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/kraken-spline-pulleys?variant=51701127086379
@@ -217,8 +217,8 @@
       - cell "24"
       - cell "18.5 mm"
       - cell "SplineXS"
-      - cell "In stock"
-    - row "WCP WCP-0564 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0564 24 9 mm 1/2\" Hex 有货":
       - cell "WCP WCP-0564":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0564?variant=35666635423904
@@ -228,8 +228,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-1444 24 9 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-1444 24 9 mm 1/2\" Hex 有货":
       - cell "WCP WCP-1444":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1444?variant=47317208957140
@@ -239,8 +239,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-0992 24 15 mm 1/2\" Hex In stock":
+      - cell "有货"
+    - row "WCP WCP-0992 24 15 mm 1/2\" Hex 有货":
       - cell "WCP WCP-0992":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0992?variant=35666688311456
@@ -250,8 +250,8 @@
       - cell "24"
       - cell "15 mm"
       - cell "1/2\" Hex"
-      - cell "In stock"
-    - row "WCP WCP-2255 24 9 mm SplineXS In stock":
+      - cell "有货"
+    - row "WCP WCP-2255 24 9 mm SplineXS 有货":
       - cell "WCP WCP-2255":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2255?variant=48472352784596
@@ -261,8 +261,8 @@
       - cell "24"
       - cell "9 mm"
       - cell "SplineXS"
-      - cell "In stock"
-    - row "WCP WCP-2260 24 15 mm SplineXS In stock":
+      - cell "有货"
+    - row "WCP WCP-2260 24 15 mm SplineXS 有货":
       - cell "WCP WCP-2260":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-2260?variant=48472353276116
@@ -272,21 +272,21 @@
       - cell "24"
       - cell "15 mm"
       - cell "SplineXS"
-      - cell "In stock"
+      - cell "有货"
 - table:
   - rowgroup:
-    - row "Matching COTS Belts14 In stock only":
-      - columnheader "Matching COTS Belts14 In stock only":
-        - text: Matching COTS Belts14
-        - switch "In stock only"
-        - text: In stock only
-    - row "SKU Teeth Width Stock":
-      - columnheader "SKU"
-      - columnheader "Teeth"
-      - columnheader "Width"
-      - columnheader "Stock"
+    - row "匹配的成品同步带14 仅显示有货":
+      - columnheader "匹配的成品同步带14 仅显示有货":
+        - text: 匹配的成品同步带14
+        - switch "仅显示有货"
+        - text: 仅显示有货
+    - row "零件号 齿数 宽度 库存":
+      - columnheader "零件号"
+      - columnheader "齿数"
+      - columnheader "宽度"
+      - columnheader "库存"
   - rowgroup:
-    - row "AndyMark am-5209_100T 100 9 mm In stock":
+    - row "AndyMark am-5209_100T 100 9 mm 有货":
       - cell "AndyMark am-5209_100T":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/9-mm-wide-5-mm-pitch-htd-timing-belts?variant=44493457326252
@@ -295,8 +295,8 @@
           - /url: https://www.andymark.com/products/9-mm-wide-5-mm-pitch-htd-timing-belts?variant=44493457326252
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "AndyMark am-5215_100T 100 15 mm In stock":
+      - cell "有货"
+    - row "AndyMark am-5215_100T 100 15 mm 有货":
       - cell "AndyMark am-5215_100T":
         - link "AndyMark":
           - /url: https://www.andymark.com/products/15-mm-wide-5-mm-pitch-htd-timing-belts?variant=44497416913068
@@ -305,8 +305,8 @@
           - /url: https://www.andymark.com/products/15-mm-wide-5-mm-pitch-htd-timing-belts?variant=44497416913068
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "Swyft 500-5M-9 100 9 mm In stock":
+      - cell "有货"
+    - row "Swyft 500-5M-9 100 9 mm 有货":
       - cell "Swyft 500-5M-9":
         - link "Swyft":
           - /url: https://shop.swyftrobotics.com/products/htd-timing-belts?variant=48536563810598
@@ -315,8 +315,8 @@
           - /url: https://shop.swyftrobotics.com/products/htd-timing-belts?variant=48536563810598
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "Swyft 500-5M-15 100 15 mm In stock":
+      - cell "有货"
+    - row "Swyft 500-5M-15 100 15 mm 有货":
       - cell "Swyft 500-5M-15":
         - link "Swyft":
           - /url: https://shop.swyftrobotics.com/products/htd-timing-belts?variant=50796015354150
@@ -325,8 +325,8 @@
           - /url: https://shop.swyftrobotics.com/products/htd-timing-belts?variant=50796015354150
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "Thrifty TTB-0144 100 9 mm In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0144 100 9 mm 有货":
       - cell "Thrifty TTB-0144":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/single-sided-9mm-wide-htd-timing-belts?variant=49610143367467
@@ -335,8 +335,8 @@
           - /url: https://www.thethriftybot.com/products/single-sided-9mm-wide-htd-timing-belts?variant=49610143367467
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "Thrifty TTB-0220 100 9 mm In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0220 100 9 mm 有货":
       - cell "Thrifty TTB-0220":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/double-sided-9mm-wide-htd-timing-belts?variant=49610649567531
@@ -345,8 +345,8 @@
           - /url: https://www.thethriftybot.com/products/double-sided-9mm-wide-htd-timing-belts?variant=49610649567531
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "Thrifty TTB-0189 100 15 mm In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0189 100 15 mm 有货":
       - cell "Thrifty TTB-0189":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/single-sided-15mm-wide-htd-timing-belts?variant=49610417602859
@@ -355,8 +355,8 @@
           - /url: https://www.thethriftybot.com/products/single-sided-15mm-wide-htd-timing-belts?variant=49610417602859
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "Thrifty TTB-0227 100 15 mm In stock":
+      - cell "有货"
+    - row "Thrifty TTB-0227 100 15 mm 有货":
       - cell "Thrifty TTB-0227":
         - link "Thrifty":
           - /url: https://www.thethriftybot.com/products/double-sided-15mm-wide-htd-timing-belts?variant=49610678632747
@@ -365,8 +365,8 @@
           - /url: https://www.thethriftybot.com/products/double-sided-15mm-wide-htd-timing-belts?variant=49610678632747
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "VBeltGuys 500-5m-09 100 9 mm In stock":
+      - cell "有货"
+    - row "VBeltGuys 500-5m-09 100 9 mm 有货":
       - cell "VBeltGuys 500-5m-09":
         - link "VBeltGuys":
           - /url: https://www.vbeltguys.com/products/500-5m-09-synchronous-timing-belt?variant=16650991811
@@ -374,8 +374,8 @@
           - /url: https://www.vbeltguys.com/products/500-5m-09-synchronous-timing-belt?variant=16650991811
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "VBeltGuys 500-5m-15 100 15 mm In stock":
+      - cell "有货"
+    - row "VBeltGuys 500-5m-15 100 15 mm 有货":
       - cell "VBeltGuys 500-5m-15":
         - link "VBeltGuys":
           - /url: https://www.vbeltguys.com/products/500-5m-15-synchronous-timing-belt?variant=16650992003
@@ -383,8 +383,8 @@
           - /url: https://www.vbeltguys.com/products/500-5m-15-synchronous-timing-belt?variant=16650992003
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "WCP WCP-0625 100 9 mm In stock":
+      - cell "有货"
+    - row "WCP WCP-0625 100 9 mm 有货":
       - cell "WCP WCP-0625":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0625?variant=35666671763616
@@ -393,8 +393,8 @@
           - /url: https://wcproducts.com/products/wcp-0625?variant=35666671763616
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "WCP WCP-1772 100 9 mm In stock":
+      - cell "有货"
+    - row "WCP WCP-1772 100 9 mm 有货":
       - cell "WCP WCP-1772":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1772?variant=45898460299476
@@ -403,8 +403,8 @@
           - /url: https://wcproducts.com/products/wcp-1772?variant=45898460299476
       - cell "100"
       - cell "9 mm"
-      - cell "In stock"
-    - row "WCP WCP-0648 100 15 mm In stock":
+      - cell "有货"
+    - row "WCP WCP-0648 100 15 mm 有货":
       - cell "WCP WCP-0648":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-0648?variant=35666675269792
@@ -413,8 +413,8 @@
           - /url: https://wcproducts.com/products/wcp-0648?variant=35666675269792
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
-    - row "WCP WCP-1794 100 15 mm In stock":
+      - cell "有货"
+    - row "WCP WCP-1794 100 15 mm 有货":
       - cell "WCP WCP-1794":
         - link "WCP":
           - /url: https://wcproducts.com/products/wcp-1794?variant=45898680991956
@@ -423,7 +423,7 @@
           - /url: https://wcproducts.com/products/wcp-1794?variant=45898680991956
       - cell "100"
       - cell "15 mm"
-      - cell "In stock"
+      - cell "有货"
 - alert:
   - img
-  - text: Warning These calculators are provided as reference only . These should not be taken as the holy truth of the universe - they are estimates created in order to guide you to the best solution. I cannot guarantee the math is perfectly accurate in all scenarios.
+  - text: 警告 这些计算器仅供参考。它们并非宇宙真理——这些估算只是为了帮助你找到最佳方案。我无法保证在所有情况下计算都完全准确。
