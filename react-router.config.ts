@@ -1,5 +1,4 @@
 import {
-  copyFileSync,
   existsSync,
   readdirSync,
   renameSync,
@@ -55,14 +54,45 @@ export default {
     const clientDirectory = join(reactRouterConfig.buildDirectory, 'client');
 
     // Hosts without SPA fallback (GitHub Pages) serve 404.html for unknown
-    // paths; booting the SPA there lets the router render its own 404 page.
-    const spaFallback = join(clientDirectory, '__spa-fallback.html');
-    const shellPath = existsSync(spaFallback)
-      ? spaFallback
-      : join(clientDirectory, 'index.html');
-    if (existsSync(shellPath)) {
-      copyFileSync(shellPath, join(clientDirectory, '404.html'));
-    }
+    // paths. A tiny standalone page avoids hydrating the SPA against the wrong
+    // prerendered tree while still pointing visitors back to the app.
+    writeFileSync(
+      join(clientDirectory, '404.html'),
+      `<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>404 未找到页面 | ReCalc</title>
+    <style>
+      :root { color-scheme: light dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f8f9fa; color: #0b0c0e; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+      main { max-width: 32rem; padding: 2rem; text-align: center; }
+      h1 { font-size: 3.5rem; margin: 0 0 .5rem; letter-spacing: -.03em; }
+      p { color: #5b6167; line-height: 1.7; margin: .25rem 0; }
+      a { display: inline-block; margin-top: 1.5rem; padding: .6rem 1.1rem; border-radius: .5rem; background: #006eb6; color: #fff; font-weight: 600; text-decoration: none; }
+      a:hover { background: #005590; }
+      .en { font-size: .85rem; color: #8a9096; }
+      @media (prefers-color-scheme: dark) {
+        body { background: #050607; color: #edeff0; }
+        p { color: #a8adb1; }
+        .en { color: #7b8085; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>404</h1>
+      <p>页面不存在或已被移动。</p>
+      <p class="en">This page could not be found.</p>
+      <a href="${SITE_URL}/">返回首页 Back to home</a>
+    </main>
+  </body>
+</html>
+`,
+    );
 
     // With a basename, React Router prerenders the pages under
     // `build/client/<basename>/`; GitHub Pages already serves the artifact at

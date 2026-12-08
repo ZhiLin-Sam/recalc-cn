@@ -28,4 +28,3 @@
   },
   "exclude": [".jj", "wpilib", "build", "tmp"]
 }
-
